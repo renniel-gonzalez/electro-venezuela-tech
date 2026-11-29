@@ -1,0 +1,3570 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ElectroVenezuela Tech &amp; Hogar — Electrónica, Cómputo y Electrodomésticos</title>
+    <meta
+      name="description"
+      content="Tienda online en Venezuela de componentes electrónicos, computación, electrodomésticos y respaldo eléctrico con precios en USD y Bolívares a tasa BCV y despacho nacional."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ElectroVenezuela Tech &amp; Hogar" />
+    <meta property="og:title" content="ElectroVenezuela Tech &amp; Hogar — Electrónica, Cómputo y Electrodomésticos" />
+    <meta
+      property="og:description"
+      content="Compra componentes electrónicos, equipos de cómputo, electrodomésticos y sistemas UPS en Venezuela con cálculo automático a tasa BCV del día y envío por MRW, Zoom o Tealca."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ElectroVenezuela Tech &amp; Hogar" />
+    <meta
+      name="twitter:description"
+      content="Tecnología, componentes electrónicos y electrodomésticos en Venezuela con precios en USD y Bs. a tasa BCV."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ElectronicsStore",
+        "name": "ElectroVenezuela Tech & Hogar",
+        "description": "Tienda especializada en componentes electrónicos, computación, electrodomésticos de línea menor y respaldo energético con despacho en toda Venezuela.",
+        "url": "https://electrovenezuela.com.ve",
+        "telephone": "+58-212-238-4910",
+        "priceRange": "$$",
+        "currenciesAccepted": "USD, VES",
+        "paymentAccepted": "Pago Móvil, Transferencia Bancaria, Zelle, Efectivo USD, Tarjeta de Débito",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Principal de Boleíta Sur, Centro Empresarial Tech Park, Galpón 4",
+          "addressLocality": "Caracas",
+          "addressRegion": "Miranda",
+          "postalCode": "1071",
+          "addressCountry": "VE"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:30",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "14:00"
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --bg-canvas: #f8fafc;
+        --bg-surface: #ffffff;
+        --bg-subtle: #f1f5f9;
+        --ink-primary: #0f172a;
+        --ink-secondary: #475569;
+        --ink-muted: #64748b;
+        --border-hairline: #e2e8f0;
+        --border-strong: #cbd5e1;
+        --accent: #0b5fff;
+        --accent-hover: #0047cc;
+        --accent-soft: #eff6ff;
+        --ok-text: #047857;
+        --ok-bg: #ecfdf5;
+        --warn-text: #b45309;
+        --warn-bg: #fffbeb;
+        --danger-text: #b91c1c;
+        --danger-bg: #fef2f2;
+        --radius-sm: 6px;
+        --radius-md: 10px;
+        --radius-lg: 14px;
+        --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.03);
+        --shadow-hover: 0 8px 24px rgba(15, 23, 42, 0.08);
+        --shadow-modal: 0 20px 50px rgba(15, 23, 42, 0.18);
+        --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-body: 'Public Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+        --ease: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--font-body);
+        font-size: 15px;
+        line-height: 1.55;
+        color: var(--ink-primary);
+        background-color: var(--bg-canvas);
+      }
+
+      h1, h2, h3, h4 {
+        font-family: var(--font-display);
+        margin: 0;
+        letter-spacing: -0.02em;
+        color: var(--ink-primary);
+      }
+
+      p {
+        margin: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+
+      button {
+        cursor: pointer;
+      }
+
+      .mono,
+      .tabular {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        border: 0;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1280px;
+        margin-inline: auto;
+        padding-inline: 24px;
+      }
+
+      /* Focus ring */
+      :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+
+      /* Top Navigation Header */
+      .site-header {
+        background: var(--bg-surface);
+        border-bottom: 1px solid var(--border-hairline);
+        z-index: 40;
+      }
+
+      @media (min-width: 768px) {
+        .site-header {
+          position: sticky;
+          top: 0;
+        }
+      }
+
+      .header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        min-height: 68px;
+        flex-wrap: wrap;
+        padding-block: 10px;
+      }
+
+      .brand-wordmark {
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 18px;
+        letter-spacing: -0.025em;
+        color: var(--ink-primary);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .brand-wordmark span {
+        color: var(--accent);
+      }
+
+      .main-nav {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+
+      .nav-link {
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--ink-secondary);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding-block: 6px;
+        border-bottom: 2px solid transparent;
+        transition: color 160ms var(--ease), border-color 160ms var(--ease);
+        background: none;
+        border-top: 0;
+        border-left: 0;
+        border-right: 0;
+      }
+
+      .nav-link:hover {
+        color: var(--ink-primary);
+        border-bottom-color: var(--accent);
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-shrink: 0;
+        flex-wrap: wrap;
+      }
+
+      .bcv-widget {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 6px 12px;
+        background: var(--bg-subtle);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+        font-size: 13px;
+        white-space: nowrap;
+      }
+
+      .bcv-label {
+        color: var(--ink-secondary);
+        font-weight: 500;
+      }
+
+      .bcv-value {
+        font-family: var(--font-mono);
+        font-weight: 600;
+        color: var(--ink-primary);
+      }
+
+      .bcv-edit-btn {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-strong);
+        border-radius: 4px;
+        padding: 3px 9px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--accent);
+        transition: background-color 150ms var(--ease), border-color 150ms var(--ease);
+        white-space: nowrap;
+      }
+
+      .bcv-edit-btn:hover {
+        background: var(--accent-soft);
+        border-color: var(--accent);
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px 18px;
+        min-height: 42px;
+        background: var(--accent);
+        color: #ffffff;
+        font-weight: 600;
+        font-size: 14px;
+        border: 1px solid var(--accent);
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 160ms var(--ease), transform 160ms var(--ease);
+      }
+
+      .btn-primary:hover:not(:disabled) {
+        background: var(--accent-hover);
+      }
+
+      .btn-primary:active:not(:disabled) {
+        transform: translateY(1px);
+      }
+
+      .btn-primary:disabled {
+        background: #cbd5e1;
+        border-color: #cbd5e1;
+        color: #64748b;
+        cursor: not-allowed;
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px 16px;
+        min-height: 42px;
+        background: var(--bg-surface);
+        color: var(--ink-primary);
+        font-weight: 600;
+        font-size: 14px;
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 160ms var(--ease), border-color 160ms var(--ease);
+      }
+
+      .btn-secondary:hover:not(:disabled) {
+        background: var(--bg-subtle);
+        border-color: var(--ink-muted);
+      }
+
+      .cart-trigger {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 9px 16px;
+        min-height: 40px;
+        background: var(--ink-primary);
+        color: #ffffff;
+        border: 1px solid var(--ink-primary);
+        border-radius: var(--radius-sm);
+        font-size: 13.5px;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition: background-color 160ms var(--ease);
+      }
+
+      .cart-trigger:hover {
+        background: #1e293b;
+      }
+
+      .cart-count {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        background: var(--accent);
+        color: #ffffff;
+        padding: 1px 7px;
+        border-radius: 4px;
+      }
+
+      /* Hero Section */
+      .hero-section {
+        background: var(--bg-surface);
+        border-bottom: 1px solid var(--border-hairline);
+        padding-block: 44px 36px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 32px;
+        align-items: stretch;
+      }
+
+      @media (min-width: 960px) {
+        .hero-grid {
+          grid-template-columns: 1.05fr 0.95fr;
+          gap: 48px;
+        }
+      }
+
+      .hero-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .hero-kicker {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--accent);
+        letter-spacing: 0.01em;
+      }
+
+      .hero-title {
+        font-size: clamp(2rem, 3.6vw, 3.15rem);
+        line-height: 1.1;
+        font-weight: 700;
+        text-wrap: balance;
+        max-width: 18ch;
+      }
+
+      .hero-desc {
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-secondary);
+        max-width: 54ch;
+      }
+
+      .hero-cta-row {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+        padding-top: 4px;
+      }
+
+      .hero-media {
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        border: 1px solid var(--border-hairline);
+        background: var(--bg-subtle);
+        min-height: 280px;
+      }
+
+      .hero-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      /* 4-column summary bar below hero split */
+      .hero-kpi-strip {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        margin-top: 32px;
+        padding-top: 28px;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      @media (min-width: 900px) {
+        .hero-kpi-strip {
+          grid-template-columns: repeat(4, 1fr);
+          gap: 24px;
+        }
+      }
+
+      .kpi-cell {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .kpi-cell-value {
+        font-family: var(--font-display);
+        font-weight: 700;
+        font-size: 18px;
+        color: var(--ink-primary);
+      }
+
+      .kpi-cell-label {
+        font-size: 13px;
+        color: var(--ink-muted);
+      }
+
+      /* Catalog Section */
+      .catalog-section {
+        padding-block: 48px 64px;
+      }
+
+      .section-header {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 24px;
+        flex-wrap: wrap;
+      }
+
+      .section-title {
+        font-size: clamp(1.5rem, 2.4vw, 2rem);
+        font-weight: 700;
+      }
+
+      .section-subtitle {
+        font-size: 14px;
+        color: var(--ink-secondary);
+        margin-top: 4px;
+      }
+
+      .results-counter {
+        font-size: 13px;
+        color: var(--ink-muted);
+        font-family: var(--font-mono);
+      }
+
+      /* Controls Bar */
+      .controls-bar {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding: 18px;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        margin-bottom: 28px;
+      }
+
+      .controls-top {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      .search-wrap {
+        position: relative;
+        flex: 1 1 280px;
+      }
+
+      .search-icon {
+        position: absolute;
+        left: 12px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--ink-muted);
+        pointer-events: none;
+      }
+
+      .search-input {
+        width: 100%;
+        min-height: 42px;
+        padding: 9px 14px 9px 38px;
+        background: var(--bg-canvas);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        font-size: 14px;
+        transition: border-color 150ms var(--ease), background-color 150ms var(--ease);
+      }
+
+      .search-input:focus {
+        border-color: var(--accent);
+        background: var(--bg-surface);
+        outline: none;
+      }
+
+      .available-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 42px;
+        padding: 8px 14px;
+        background: var(--bg-canvas);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        font-size: 13.5px;
+        font-weight: 500;
+        user-select: none;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+
+      .available-toggle input {
+        width: 16px;
+        height: 16px;
+        accent-color: var(--accent);
+        cursor: pointer;
+      }
+
+      .category-tabs {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-wrap: wrap;
+        padding: 4px;
+        background: var(--bg-subtle);
+        border-radius: var(--radius-sm);
+      }
+
+      .cat-tab {
+        padding: 7px 13px;
+        min-height: 36px;
+        border: 0;
+        background: transparent;
+        color: var(--ink-secondary);
+        font-size: 13px;
+        font-weight: 500;
+        border-radius: 4px;
+        white-space: nowrap;
+        transition: background-color 150ms var(--ease), color 150ms var(--ease);
+      }
+
+      .cat-tab:hover {
+        color: var(--ink-primary);
+      }
+
+      .cat-tab.active {
+        background: var(--bg-surface);
+        color: var(--ink-primary);
+        font-weight: 600;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+      }
+
+      /* Product Grid */
+      .product-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      @media (min-width: 640px) {
+        .product-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .product-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .product-card {
+        display: flex;
+        flex-direction: column;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        transition: transform 180ms var(--ease), box-shadow 180ms var(--ease), border-color 180ms var(--ease);
+      }
+
+      .product-card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-hover);
+        border-color: var(--border-strong);
+      }
+
+      .card-media {
+        position: relative;
+        aspect-ratio: 4 / 3;
+        background: #f1f5f9;
+        overflow: hidden;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .card-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 240ms var(--ease);
+      }
+
+      .product-card:hover .card-media img {
+        transform: scale(1.02);
+      }
+
+      .photo-fallback-label {
+        position: absolute;
+        inset: 0;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 18px;
+        text-align: center;
+        background: #1e293b;
+        color: #f8fafc;
+      }
+
+      .photo-fallback-label.visible {
+        display: flex;
+      }
+
+      .photo-fallback-sku {
+        font-family: var(--font-mono);
+        font-size: 11.5px;
+        font-weight: 600;
+        color: #93c5fd;
+        letter-spacing: 0.04em;
+      }
+
+      .photo-fallback-name {
+        font-family: var(--font-display);
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.3;
+        color: #ffffff;
+        max-width: 26ch;
+      }
+
+      .photo-fallback-brand {
+        font-size: 12px;
+        color: #cbd5e1;
+      }
+
+      .card-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        padding: 18px;
+        gap: 10px;
+      }
+
+      .card-meta-line {
+        font-size: 12px;
+        color: var(--ink-muted);
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+
+      .card-meta-sku {
+        font-family: var(--font-mono);
+        color: var(--ink-secondary);
+      }
+
+      .card-title {
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.35;
+        color: var(--ink-primary);
+      }
+
+      .card-specs {
+        font-size: 13px;
+        line-height: 1.45;
+        color: var(--ink-secondary);
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
+      .card-stock-row {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 12.5px;
+        font-weight: 600;
+        margin-top: auto;
+        padding-top: 6px;
+      }
+
+      .status-ok { color: var(--ok-text); }
+      .status-warn { color: var(--warn-text); }
+      .status-danger { color: var(--danger-text); }
+
+      .card-pricing {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px;
+        padding-top: 10px;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .price-usd {
+        font-family: var(--font-mono);
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--ink-primary);
+      }
+
+      .price-ves {
+        font-family: var(--font-mono);
+        font-size: 13px;
+        color: var(--ink-muted);
+      }
+
+      .card-actions {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 8px;
+        padding-top: 4px;
+      }
+
+      .btn-card-detail {
+        min-height: 40px;
+        padding: 8px 12px;
+        background: var(--bg-canvas);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-primary);
+        white-space: nowrap;
+        transition: background-color 150ms var(--ease);
+      }
+
+      .btn-card-detail:hover {
+        background: var(--bg-subtle);
+      }
+
+      .btn-card-add {
+        min-height: 40px;
+        padding: 8px 14px;
+        background: var(--accent);
+        border: 1px solid var(--accent);
+        border-radius: var(--radius-sm);
+        font-size: 13px;
+        font-weight: 600;
+        color: #ffffff;
+        white-space: nowrap;
+        transition: background-color 150ms var(--ease);
+      }
+
+      .btn-card-add:hover:not(:disabled) {
+        background: var(--accent-hover);
+      }
+
+      .btn-card-add:disabled {
+        background: #e2e8f0;
+        border-color: #e2e8f0;
+        color: #64748b;
+        cursor: not-allowed;
+      }
+
+      /* Empty state */
+      .empty-state {
+        grid-column: 1 / -1;
+        text-align: center;
+        padding: 56px 24px;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+      }
+
+      .empty-state h3 {
+        font-size: 18px;
+        margin-bottom: 8px;
+      }
+
+      .empty-state p {
+        color: var(--ink-secondary);
+        font-size: 14px;
+        margin-bottom: 18px;
+      }
+
+      /* Logistics & Dispatch Section */
+      .dispatch-section {
+        background: var(--bg-surface);
+        border-top: 1px solid var(--border-hairline);
+        border-bottom: 1px solid var(--border-hairline);
+        padding-block: 52px;
+      }
+
+      .dispatch-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin-top: 28px;
+      }
+
+      @media (min-width: 768px) {
+        .dispatch-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .dispatch-block {
+        padding: 24px;
+        background: var(--bg-canvas);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .dispatch-block-index {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .dispatch-block h3 {
+        font-size: 17px;
+      }
+
+      .dispatch-block p {
+        font-size: 14px;
+        color: var(--ink-secondary);
+        line-height: 1.55;
+      }
+
+      /* Footer */
+      .site-footer {
+        background: #0f172a;
+        color: #cbd5e1;
+        padding-block: 44px 32px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding-bottom: 28px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      @media (min-width: 768px) {
+        .footer-grid {
+          grid-template-columns: 1.4fr 1fr 1fr;
+        }
+      }
+
+      .footer-brand {
+        font-family: var(--font-display);
+        font-size: 18px;
+        font-weight: 700;
+        color: #ffffff;
+        margin-bottom: 8px;
+      }
+
+      .footer-text {
+        font-size: 13.5px;
+        color: #94a3b8;
+        max-width: 42ch;
+        line-height: 1.6;
+      }
+
+      .footer-heading {
+        font-size: 13px;
+        font-weight: 600;
+        color: #ffffff;
+        margin-bottom: 12px;
+      }
+
+      .footer-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        font-size: 13.5px;
+        color: #94a3b8;
+      }
+
+      .footer-list button,
+      .footer-list a {
+        background: none;
+        border: 0;
+        padding: 0;
+        color: inherit;
+        text-align: left;
+      }
+
+      .footer-list a:hover,
+      .footer-list button:hover {
+        color: #ffffff;
+      }
+
+      .footer-bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        padding-top: 20px;
+        font-size: 12.5px;
+        color: #64748b;
+      }
+
+      /* Overlays, Modals, and Slide-Over Cart Drawer */
+      .backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.56);
+        z-index: 80;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 16px;
+      }
+
+      .backdrop.open {
+        display: flex;
+      }
+
+      .modal-card {
+        background: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-modal);
+        width: 100%;
+        max-height: 92vh;
+        overflow-y: auto;
+        position: relative;
+      }
+
+      .modal-sm { max-width: 440px; }
+      .modal-md { max-width: 780px; }
+      .modal-xl { max-width: 1180px; }
+
+      .modal-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 18px 24px;
+        border-bottom: 1px solid var(--border-hairline);
+        position: sticky;
+        top: 0;
+        background: var(--bg-surface);
+        z-index: 5;
+      }
+
+      .modal-header h2 {
+        font-size: 18px;
+        font-weight: 700;
+      }
+
+      .icon-close {
+        width: 36px;
+        height: 36px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg-subtle);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+        color: var(--ink-primary);
+      }
+
+      .icon-close:hover {
+        background: #e2e8f0;
+      }
+
+      .modal-body {
+        padding: 24px;
+      }
+
+      /* Quick View Modal Layout */
+      .pdp-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      @media (min-width: 720px) {
+        .pdp-grid {
+          grid-template-columns: 1fr 1.05fr;
+        }
+      }
+
+      .pdp-media {
+        position: relative;
+        aspect-ratio: 4 / 3;
+        background: var(--bg-subtle);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+      }
+
+      .pdp-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .pdp-info {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .pdp-spec-box {
+        padding: 12px 14px;
+        background: var(--bg-canvas);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+        font-size: 13.5px;
+        color: var(--ink-secondary);
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .qty-stepper {
+        display: inline-flex;
+        align-items: center;
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        overflow: hidden;
+        background: var(--bg-surface);
+      }
+
+      .qty-stepper button {
+        width: 36px;
+        height: 38px;
+        border: 0;
+        background: var(--bg-subtle);
+        font-weight: 700;
+        font-size: 16px;
+      }
+
+      .qty-stepper button:hover:not(:disabled) {
+        background: #e2e8f0;
+      }
+
+      .qty-stepper button:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
+      }
+
+      .qty-stepper span {
+        min-width: 42px;
+        text-align: center;
+        font-family: var(--font-mono);
+        font-weight: 600;
+        font-size: 14px;
+      }
+
+      /* Cart Slide-Over Drawer */
+      .drawer-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.54);
+        z-index: 90;
+        display: none;
+        justify-content: flex-end;
+      }
+
+      .drawer-backdrop.open {
+        display: flex;
+      }
+
+      .drawer-panel {
+        width: 100%;
+        max-width: 480px;
+        height: 100%;
+        background: var(--bg-surface);
+        display: flex;
+        flex-direction: column;
+        box-shadow: -12px 0 40px rgba(15, 23, 42, 0.16);
+      }
+
+      .drawer-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px 22px;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .drawer-body {
+        flex: 1;
+        overflow-y: auto;
+        padding: 20px 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .cart-item {
+        display: grid;
+        grid-template-columns: 68px 1fr;
+        gap: 12px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .cart-item-img {
+        position: relative;
+        width: 68px;
+        height: 54px;
+        border-radius: var(--radius-sm);
+        overflow: hidden;
+        border: 1px solid var(--border-hairline);
+        background: var(--bg-subtle);
+      }
+
+      .cart-item-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .cart-item-img .photo-fallback-label {
+        padding: 4px;
+        gap: 2px;
+      }
+
+      .cart-item-img .photo-fallback-name,
+      .cart-item-img .photo-fallback-brand {
+        display: none;
+      }
+
+      .cart-item-img .photo-fallback-sku {
+        font-size: 9px;
+      }
+
+      .wms-thumb {
+        width: 44px;
+        height: 34px;
+        border-radius: 4px;
+        overflow: hidden;
+        border: 1px solid var(--border-hairline);
+        background: var(--bg-subtle);
+        position: relative;
+        flex-shrink: 0;
+      }
+
+      .wms-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .wms-thumb .photo-fallback-label {
+        padding: 2px;
+      }
+
+      .wms-thumb .photo-fallback-name,
+      .wms-thumb .photo-fallback-brand {
+        display: none;
+      }
+
+      .wms-thumb .photo-fallback-sku {
+        font-size: 7.5px;
+      }
+
+      .cart-item-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      .cart-item-name {
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.3;
+      }
+
+      .cart-remove-btn {
+        background: none;
+        border: 0;
+        color: var(--danger-text);
+        font-size: 12px;
+        font-weight: 600;
+        padding: 2px 4px;
+      }
+
+      .cart-item-bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-top: 8px;
+      }
+
+      .cart-mini-stepper {
+        display: inline-flex;
+        align-items: center;
+        border: 1px solid var(--border-strong);
+        border-radius: 4px;
+      }
+
+      .cart-mini-stepper button {
+        width: 28px;
+        height: 28px;
+        border: 0;
+        background: var(--bg-subtle);
+        font-weight: 700;
+      }
+
+      .cart-mini-stepper span {
+        min-width: 30px;
+        text-align: center;
+        font-family: var(--font-mono);
+        font-size: 13px;
+      }
+
+      .form-section {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 14px;
+        background: var(--bg-canvas);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+      }
+
+      .form-section-title {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--ink-primary);
+      }
+
+      .radio-option {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 12px;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        font-size: 13.5px;
+      }
+
+      .radio-option input {
+        margin-top: 3px;
+        accent-color: var(--accent);
+      }
+
+      .field-group {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+
+      .field-group label {
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--ink-secondary);
+      }
+
+      .field-input {
+        width: 100%;
+        min-height: 38px;
+        padding: 7px 10px;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-strong);
+        border-radius: 5px;
+        font-size: 13.5px;
+      }
+
+      .drawer-footer {
+        padding: 16px 22px 20px;
+        border-top: 1px solid var(--border-hairline);
+        background: var(--bg-canvas);
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .summary-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        font-size: 13.5px;
+        color: var(--ink-secondary);
+      }
+
+      .summary-row.total {
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--ink-primary);
+        padding-top: 8px;
+        border-top: 1px solid var(--border-strong);
+      }
+
+      /* WMS Warehouse Modal */
+      .wms-kpis {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+        margin-bottom: 20px;
+      }
+
+      @media (min-width: 768px) {
+        .wms-kpis {
+          grid-template-columns: repeat(4, 1fr);
+        }
+      }
+
+      .wms-kpi-card {
+        padding: 14px 16px;
+        background: var(--bg-canvas);
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+      }
+
+      .wms-kpi-label {
+        font-size: 12.5px;
+        color: var(--ink-muted);
+      }
+
+      .wms-kpi-value {
+        font-family: var(--font-mono);
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--ink-primary);
+        margin-top: 4px;
+      }
+
+      .wms-kpi-sub {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        color: var(--ink-secondary);
+        margin-top: 2px;
+      }
+
+      .wms-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 16px;
+      }
+
+      .wms-toolbar-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        flex: 1;
+      }
+
+      .wms-toolbar-right {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      .table-scroll {
+        width: 100%;
+        overflow-x: auto;
+        border: 1px solid var(--border-hairline);
+        border-radius: var(--radius-sm);
+        background: var(--bg-surface);
+      }
+
+      .wms-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13.5px;
+        text-align: left;
+      }
+
+      .wms-table th {
+        background: var(--bg-subtle);
+        padding: 10px 12px;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--ink-secondary);
+        border-bottom: 1px solid var(--border-hairline);
+        white-space: nowrap;
+      }
+
+      .wms-table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--border-hairline);
+        vertical-align: middle;
+      }
+
+      .wms-table tr:last-child td {
+        border-bottom: 0;
+      }
+
+      .wms-adjust-group {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .btn-adj {
+        min-height: 30px;
+        padding: 4px 10px;
+        border-radius: 4px;
+        font-family: var(--font-mono);
+        font-size: 12.5px;
+        font-weight: 600;
+        border: 1px solid var(--border-strong);
+        background: var(--bg-surface);
+      }
+
+      .btn-adj-minus:hover:not(:disabled) {
+        background: var(--danger-bg);
+        border-color: var(--danger-text);
+        color: var(--danger-text);
+      }
+
+      .btn-adj-plus:hover {
+        background: var(--ok-bg);
+        border-color: var(--ok-text);
+        color: var(--ok-text);
+      }
+
+      .btn-adj:disabled {
+        opacity: 0.4;
+        cursor: not-allowed;
+      }
+
+      .kardex-section {
+        margin-top: 28px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .kardex-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+
+      .kardex-header h3 {
+        font-size: 16px;
+      }
+
+      .kardex-scroll {
+        max-height: 240px;
+        overflow-y: auto;
+      }
+
+      /* Toast Feedback */
+      .toast-stack {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 120;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        pointer-events: none;
+      }
+
+      .toast-item {
+        background: #0f172a;
+        color: #ffffff;
+        padding: 11px 16px;
+        border-radius: var(--radius-sm);
+        font-size: 13.5px;
+        font-weight: 500;
+        box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+        max-width: 340px;
+      }
+
+      /* Receipt Print Styles */
+      .receipt-box {
+        padding: 18px;
+        background: var(--bg-canvas);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .receipt-meta-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        font-size: 13px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#inicio" class="brand-wordmark">Electro<span>Venezuela</span> Tech &amp; Hogar</a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="#catalogo" class="nav-link">Catálogo</a>
+          <a href="#despacho" class="nav-link">Despacho</a>
+          <button type="button" id="openWarehouseNavBtn" class="nav-link">Panel de Almacén</button>
+        </nav>
+
+        <div class="header-actions">
+          <div class="bcv-widget" title="Tasa oficial de cambio BCV utilizada en toda la tienda">
+            <span class="bcv-label">Tasa BCV del día:</span>
+            <span id="headerBcvValue" class="bcv-value">Bs. 52,40</span>
+            <button type="button" id="openBcvModalBtn" class="bcv-edit-btn">Actualizar</button>
+          </div>
+          <button type="button" id="openCartBtn" class="cart-trigger" aria-label="Abrir carrito de compras">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Carrito</span>
+            <span id="headerCartCount" class="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <span class="hero-kicker">Caracas · Distribución técnica y línea hogar</span>
+              <h1 class="hero-title">Electrónica, cómputo y hogar con inventario real</h1>
+              <p class="hero-desc">
+                Abastece tus proyectos de ingeniería, estaciones de trabajo y cocina con precios
+                calculados automáticamente en dólares y bolívares a tasa BCV, control de rack en
+                tiempo real y envío nacional asegurado.
+              </p>
+              <div class="hero-cta-row">
+                <a href="#catalogo" class="btn-primary">Explorar catálogo</a>
+                <button type="button" id="heroWarehouseBtn" class="btn-secondary">Panel de Almacén</button>
+              </div>
+            </div>
+            <div class="hero-media" style="position:relative;">
+              <img
+                src="/src/assets/images/hero_electro_tech_hogar_1795910952699.jpg"
+                alt="Mesa de trabajo con placa de desarrollo electrónico, monitor IPS, freidora de aire digital y estación de energía portátil"
+                referrerpolicy="no-referrer"
+                onerror="window.handleImgError(this, 0)"
+              />
+              <div class="photo-fallback-label">
+                <span class="photo-fallback-sku">CARACAS · VENEZUELA</span>
+                <span class="photo-fallback-name">ElectroVenezuela Tech &amp; Hogar</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-kpi-strip" aria-label="Resumen operativo de tienda">
+            <div class="kpi-cell">
+              <span id="heroSkusCount" class="kpi-cell-value tabular">20 referencias</span>
+              <span class="kpi-cell-label">SKUs auditados en 4 zonas de almacén</span>
+            </div>
+            <div class="kpi-cell">
+              <span class="kpi-cell-value">Moneda dual USD / Bs.</span>
+              <span class="kpi-cell-label">Conversión instantánea a tasa BCV vigente</span>
+            </div>
+            <div class="kpi-cell">
+              <span class="kpi-cell-value">MRW · Zoom · Tealca</span>
+              <span class="kpi-cell-label">Encomienda asegurada a los 23 estados</span>
+            </div>
+            <div class="kpi-cell">
+              <span class="kpi-cell-value">Boleíta Sur, Caracas</span>
+              <span class="kpi-cell-label">Retiro inmediato directo en almacén</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalogo" class="catalog-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Catálogo de Productos</h2>
+              <p class="section-subtitle">
+                Stock sincronizado con nuestro centro de distribución. Selecciona cualquier artículo para ver su ficha y rack.
+              </p>
+            </div>
+            <span id="catalogCountText" class="results-counter">Mostrando 20 de 20 SKUs</span>
+          </div>
+
+          <div class="controls-bar">
+            <div class="controls-top">
+              <div class="search-wrap">
+                <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <path d="m21 21-4.3-4.3"></path>
+                </svg>
+                <label for="searchInput" class="sr-only">Buscar productos</label>
+                <input
+                  type="search"
+                  id="searchInput"
+                  class="search-input"
+                  placeholder="Buscar por nombre, marca, categoría o código SKU (ej. VE-COMP-001)..."
+                />
+              </div>
+
+              <label class="available-toggle">
+                <input type="checkbox" id="onlyAvailableCheckbox" />
+                <span>Solo disponibles</span>
+              </label>
+            </div>
+
+            <div id="categoryTabs" class="category-tabs" role="tablist" aria-label="Filtrar por categoría"></div>
+          </div>
+
+          <div id="productGrid" class="product-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="despacho" class="dispatch-section">
+        <div class="container">
+          <h2 class="section-title">Logística, Facturación y Despacho en Venezuela</h2>
+          <p class="section-subtitle">
+            Operación transparente desde nuestro almacén central en Boleíta Sur hasta todo el país.
+          </p>
+
+          <div class="dispatch-grid">
+            <article class="dispatch-block">
+              <span class="dispatch-block-index">01. Retiro en Almacén</span>
+              <h3>Entrega directa en Boleíta Sur</h3>
+              <p>
+                Retira tu orden el mismo día en nuestro centro de despacho en Caracas presentando tu
+                número de orden y cédula de identidad. Horario corrido de lunes a sábado.
+              </p>
+            </article>
+
+            <article class="dispatch-block">
+              <span class="dispatch-block-index">02. Envíos Nacionales</span>
+              <h3>MRW, Zoom y Tealca asegurados</h3>
+              <p>
+                Despachamos diariamente equipos electrónicos con embalaje antiestático y protección de
+                espuma hacia oficinas comerciales o direcciones en los 23 estados.
+              </p>
+            </article>
+
+            <article class="dispatch-block">
+              <span class="dispatch-block-index">03. Facturación y Tasa BCV</span>
+              <h3>IVA 16% desglosado y respaldo</h3>
+              <p>
+                Cada orden detalla subtotal, IVA (16%), total en dólares estadounidenses y equivalente
+                exacto en bolívares según la tasa BCV oficial configurada en la tienda.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">ElectroVenezuela Tech &amp; Hogar</div>
+            <p class="footer-text">
+              Comercializadora técnica de electrónica, componentes de desarrollo, computación, línea
+              menor del hogar y protección eléctrica. Av. Principal de Boleíta Sur, Galpón 4, Caracas.
+            </p>
+          </div>
+
+          <div>
+            <div class="footer-heading">Categorías</div>
+            <ul class="footer-list">
+              <li><a href="#catalogo" data-footer-cat="Componentes Electrónicos y Desarrollo">Componentes Electrónicos</a></li>
+              <li><a href="#catalogo" data-footer-cat="Computación y Redes">Computación y Redes</a></li>
+              <li><a href="#catalogo" data-footer-cat="Electrodomésticos y Línea Menor">Electrodomésticos</a></li>
+              <li><a href="#catalogo" data-footer-cat="Energía y Seguridad Electrónica">Energía y Seguridad</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="footer-heading">Gestión y Atención</div>
+            <ul class="footer-list">
+              <li><button type="button" id="footerWarehouseBtn">Abrir Panel de Almacén (WMS)</button></li>
+              <li><button type="button" id="footerBcvBtn">Actualizar Tasa BCV</button></li>
+              <li><span>Tel: +58 (212) 238-4910</span></li>
+              <li><span>despacho@electrovenezuela.com.ve</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 ElectroVenezuela Tech &amp; Hogar C.A. · RIF J-50482910-4</span>
+          <span>Precios expresados en USD y Bs. según tasa BCV del día</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal: Tasa BCV -->
+    <div id="bcvModal" class="backdrop" role="dialog" aria-modal="true" aria-labelledby="bcvModalTitle">
+      <div class="modal-card modal-sm">
+        <div class="modal-header">
+          <h2 id="bcvModalTitle">Actualizar Tasa BCV del día</h2>
+          <button type="button" class="icon-close" data-close-modal="bcvModal" aria-label="Cerrar">&times;</button>
+        </div>
+        <form id="bcvForm" class="modal-body" style="display:flex; flex-direction:column; gap:14px;">
+          <p style="font-size:13.5px; color:var(--ink-secondary);">
+            Al actualizar la tasa oficial Bs./USD, todos los precios del catálogo, carrito y valoración
+            del almacén se recalculan al instante y quedan guardados en este navegador.
+          </p>
+          <div class="field-group">
+            <label for="bcvRateInput">Tasa BCV (Bolívares por 1 USD)</label>
+            <input
+              type="number"
+              id="bcvRateInput"
+              class="field-input mono"
+              step="0.01"
+              min="1"
+              required
+            />
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="bcv-edit-btn" data-preset-bcv="50.00">Bs. 50,00</button>
+            <button type="button" class="bcv-edit-btn" data-preset-bcv="52.40">Bs. 52,40</button>
+            <button type="button" class="bcv-edit-btn" data-preset-bcv="55.10">Bs. 55,10</button>
+            <button type="button" class="bcv-edit-btn" data-preset-bcv="58.75">Bs. 58,75</button>
+          </div>
+          <div style="display:flex; justify-content:flex-end; gap:10px; padding-top:6px;">
+            <button type="button" class="btn-secondary" data-close-modal="bcvModal">Cancelar</button>
+            <button type="submit" class="btn-primary">Aplicar tasa</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal: Vista Rápida de Producto -->
+    <div id="quickViewModal" class="backdrop" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+      <div class="modal-card modal-md">
+        <div class="modal-header">
+          <h2 id="qvTitle">Ficha Técnica del Producto</h2>
+          <button type="button" class="icon-close" data-close-modal="quickViewModal" aria-label="Cerrar">&times;</button>
+        </div>
+        <div id="quickViewBody" class="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Modal: Panel de Almacén (WMS) -->
+    <div id="warehouseModal" class="backdrop" role="dialog" aria-modal="true" aria-labelledby="wmsTitle">
+      <div class="modal-card modal-xl">
+        <div class="modal-header">
+          <div>
+            <h2 id="wmsTitle">Panel de Almacén — Control Logístico y Kardex</h2>
+          </div>
+          <button type="button" class="icon-close" data-close-modal="warehouseModal" aria-label="Cerrar">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div id="wmsKpiStrip" class="wms-kpis"></div>
+
+          <div class="wms-toolbar">
+            <div class="wms-toolbar-left">
+              <input
+                type="search"
+                id="wmsSearchInput"
+                class="field-input"
+                style="max-width:260px;"
+                placeholder="Filtrar SKU, producto o rack..."
+                aria-label="Filtrar inventario"
+              />
+              <select id="wmsCategoryFilter" class="field-input" style="max-width:240px;" aria-label="Categoría en almacén">
+                <option value="Todas">Todas las categorías</option>
+              </select>
+              <label class="available-toggle" style="min-height:38px; padding:6px 12px;">
+                <input type="checkbox" id="wmsAlertOnlyCheckbox" />
+                <span>Solo alertas de reposición</span>
+              </label>
+            </div>
+            <div class="wms-toolbar-right">
+              <button type="button" id="simulateScenarioBtn" class="btn-secondary" style="min-height:38px; padding:7px 12px; font-size:13px;">
+                Simular escenario de prueba
+              </button>
+              <button type="button" id="resetInventoryBtn" class="btn-secondary" style="min-height:38px; padding:7px 12px; font-size:13px;">
+                Restaurar base
+              </button>
+            </div>
+          </div>
+
+          <div class="table-scroll">
+            <table class="wms-table">
+              <thead>
+                <tr>
+                  <th>SKU</th>
+                  <th>Producto / Marca</th>
+                  <th>Ubicación Física</th>
+                  <th>Stock Actual</th>
+                  <th>Stock Mínimo</th>
+                  <th>Estado Logístico</th>
+                  <th>Ajuste Rápido</th>
+                </tr>
+              </thead>
+              <tbody id="wmsTableBody"></tbody>
+            </table>
+          </div>
+
+          <div class="kardex-section">
+            <div class="kardex-header">
+              <div>
+                <h3>Bitácora de Movimientos (Kardex Simplificado)</h3>
+                <p style="font-size:13px; color:var(--ink-secondary);">
+                  Registro cronológico automático de reposiciones, ajustes manuales y salidas por ventas.
+                </p>
+              </div>
+              <button type="button" id="clearKardexBtn" class="btn-secondary" style="min-height:34px; padding:5px 10px; font-size:12.5px;">
+                Limpiar bitácora
+              </button>
+            </div>
+            <div class="table-scroll kardex-scroll">
+              <table class="wms-table">
+                <thead>
+                  <tr>
+                    <th>Hora</th>
+                    <th>SKU</th>
+                    <th>Producto</th>
+                    <th>Tipo de Movimiento</th>
+                    <th>Cantidad</th>
+                    <th>Stock Resultante</th>
+                  </tr>
+                </thead>
+                <tbody id="kardexTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal: Comprobante / Orden de Despacho -->
+    <div id="receiptModal" class="backdrop" role="dialog" aria-modal="true" aria-labelledby="receiptTitle">
+      <div class="modal-card modal-md">
+        <div class="modal-header">
+          <h2 id="receiptTitle">Orden de Despacho Confirmada</h2>
+          <button type="button" class="icon-close" data-close-modal="receiptModal" aria-label="Cerrar">&times;</button>
+        </div>
+        <div id="receiptBody" class="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Modal: Cambiar Foto de Producto (WMS) -->
+    <div id="editPhotoModal" class="backdrop" role="dialog" aria-modal="true" aria-labelledby="editPhotoTitle">
+      <div class="modal-card modal-sm">
+        <div class="modal-header">
+          <h2 id="editPhotoTitle">Cambiar fotografía del producto</h2>
+          <button type="button" class="icon-close" data-close-modal="editPhotoModal" aria-label="Cerrar">&times;</button>
+        </div>
+        <form id="editPhotoForm" class="modal-body" style="display:flex; flex-direction:column; gap:14px;">
+          <div>
+            <div id="editPhotoSku" class="mono" style="font-size:12px; color:var(--accent); font-weight:600;"></div>
+            <div id="editPhotoName" style="font-weight:700; font-size:15px; margin-top:2px;"></div>
+          </div>
+
+          <div class="pdp-media" style="max-height:190px; position:relative;">
+            <img id="editPhotoPreviewImg" src="" alt="Vista previa" referrerpolicy="no-referrer" />
+            <div id="editPhotoPreviewFallback" class="photo-fallback-label">
+              <span class="photo-fallback-sku" id="editPhotoFallbackSku"></span>
+              <span class="photo-fallback-name" id="editPhotoFallbackName"></span>
+              <span class="photo-fallback-brand">URL no cargada aún</span>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="editPhotoPrimaryInput">URL de fotografía principal</label>
+            <input
+              type="url"
+              id="editPhotoPrimaryInput"
+              class="field-input mono"
+              placeholder="https://..."
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="editPhotoAltInput">URL de fotografía alternativa (respaldo)</label>
+            <input
+              type="url"
+              id="editPhotoAltInput"
+              class="field-input mono"
+              placeholder="https://..."
+            />
+          </div>
+
+          <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; padding-top:4px;">
+            <button type="button" id="restoreOriginalPhotoBtn" class="btn-secondary" style="font-size:13px;">
+              Restaurar original
+            </button>
+            <div style="display:flex; gap:8px;">
+              <button type="button" class="btn-secondary" data-close-modal="editPhotoModal">Cancelar</button>
+              <button type="submit" class="btn-primary">Guardar foto</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Slide-Over Cart & Checkout Drawer -->
+    <div id="cartDrawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <h2 id="cartDrawerTitle" style="font-size:18px;">Tu Carrito de Compra</h2>
+          <button type="button" id="closeCartBtn" class="icon-close" aria-label="Cerrar carrito">&times;</button>
+        </div>
+
+        <div id="cartDrawerBody" class="drawer-body"></div>
+
+        <div id="cartDrawerFooter" class="drawer-footer"></div>
+      </div>
+    </div>
+
+    <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+    <script>
+      (function () {
+        'use strict';
+
+        // Storage keys
+        const STORAGE_KEYS = {
+          INVENTORY: 'ev_inventory_v2',
+          BCV_RATE: 'ev_bcv_rate_v1',
+          CART: 'ev_cart_v1',
+          KARDEX: 'ev_kardex_v1'
+        };
+
+        const DEFAULT_BCV_RATE = 52.40;
+        const IVA_RATE = 0.16;
+
+        const CATEGORIES = [
+          'Componentes Electrónicos y Desarrollo',
+          'Computación y Redes',
+          'Electrodomésticos y Línea Menor',
+          'Energía y Seguridad Electrónica'
+        ];
+
+        // Initial catalog: 20 authentic products with 20 distinct real photograph URLs + unique secondary real photo fallback URLs
+        const INITIAL_CATALOG = [
+          {
+            id: 1,
+            sku: 'VE-COMP-001',
+            nombre: 'Placa Arduino Uno R3 ATmega328P + Cable USB',
+            marca: 'Arduino',
+            categoria: 'Componentes Electrónicos y Desarrollo',
+            especificaciones: 'Microcontrolador ATmega328P 16MHz, 14 pines E/S digitales (6 PWM), 6 entradas analógicas, voltaje operativo 5V.',
+            ubicacionAlmacen: 'Zona A - Pasillo 1 - Rack 02',
+            stockActual: 18,
+            stockMinimo: 5,
+            precioUSD: 18.50,
+            imagen: 'https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg',
+            imagenAlternativa: 'https://upload.wikimedia.org/wikipedia/commons/1/1c/Arduino-uno.jpg'
+          },
+          {
+            id: 2,
+            sku: 'VE-COMP-002',
+            nombre: 'Módulo de Desarrollo ESP32-WROOM-32 Wi-Fi + Bluetooth',
+            marca: 'Espressif',
+            categoria: 'Componentes Electrónicos y Desarrollo',
+            especificaciones: 'CPU Dual-Core Tensilica LX6 240MHz, Wi-Fi 802.11 b/g/n, Bluetooth BLE 4.2, conector USB-C CH340, 38 pines GPIO.',
+            ubicacionAlmacen: 'Zona A - Pasillo 1 - Rack 04',
+            stockActual: 24,
+            stockMinimo: 6,
+            precioUSD: 11.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/ESP32_Espressif_ESP-WROOM-32_Dev_Board.jpg/960px-ESP32_Espressif_ESP-WROOM-32_Dev_Board.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/ESP32_Dev_Board.jpg/960px-ESP32_Dev_Board.jpg'
+          },
+          {
+            id: 3,
+            sku: 'VE-COMP-003',
+            nombre: 'Multímetro Digital True RMS Auto-Rango UT139C',
+            marca: 'UNI-T',
+            categoria: 'Componentes Electrónicos y Desarrollo',
+            especificaciones: 'Medición AC/DC hasta 600V, corriente 10A, capacitancia, frecuencia, temperatura y detección NCV sin contacto.',
+            ubicacionAlmacen: 'Zona A - Pasillo 2 - Rack 01',
+            stockActual: 4,
+            stockMinimo: 5,
+            precioUSD: 38.00,
+            imagen: 'https://upload.wikimedia.org/wikipedia/commons/a/a6/Digital_Multimeter_Aka.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Digital_multimeter.jpg/960px-Digital_multimeter.jpg'
+          },
+          {
+            id: 4,
+            sku: 'VE-COMP-004',
+            nombre: 'Kit Protoboard 830 Puntos + 300 Resistencias y Jumpers',
+            marca: 'Elegoo',
+            categoria: 'Componentes Electrónicos y Desarrollo',
+            especificaciones: 'Protoboard sin soldadura 830 puntos, módulo fuente 3.3V/5V, 65 cables macho-macho y surtido de resistencias 1/4W.',
+            ubicacionAlmacen: 'Zona A - Pasillo 2 - Rack 05',
+            stockActual: 15,
+            stockMinimo: 4,
+            precioUSD: 14.75,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/960px-Electronics-White-Breadboard.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/960px-400_points_breadboard.jpg'
+          },
+          {
+            id: 5,
+            sku: 'VE-COMP-005',
+            nombre: 'Estación de Soldadura Digital Controlada 60W 480°C',
+            marca: 'Yihua',
+            categoria: 'Componentes Electrónicos y Desarrollo',
+            especificaciones: 'Display LED de temperatura 200°C-480°C, calentamiento rápido cerámico, soporte metálico y 5 puntas intercambiables.',
+            ubicacionAlmacen: 'Zona A - Pasillo 3 - Rack 02',
+            stockActual: 3,
+            stockMinimo: 3,
+            precioUSD: 62.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Hakko_936_soldering_station_complete.jpeg/960px-Hakko_936_soldering_station_complete.jpeg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Soldering_Station_Weller.jpg/960px-Soldering_Station_Weller.jpg'
+          },
+          {
+            id: 6,
+            sku: 'VE-COMP-006',
+            nombre: 'Fuente de Poder Regulable DC de Laboratorio 0-30V / 10A',
+            marca: 'Wanptek',
+            categoria: 'Componentes Electrónicos y Desarrollo',
+            especificaciones: 'Regulación precisa de voltaje y corriente constante, pantalla LED de 4 dígitos, protección contra cortocircuitos.',
+            ubicacionAlmacen: 'Zona A - Pasillo 3 - Rack 04',
+            stockActual: 0,
+            stockMinimo: 2,
+            precioUSD: 74.50,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Linear-Power-Supply-AB.jpg/960px-Linear-Power-Supply-AB.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Power_supply.jpg/960px-Power_supply.jpg'
+          },
+          {
+            id: 7,
+            sku: 'VE-PCNT-001',
+            nombre: 'Unidad SSD NVMe M.2 PCIe Gen4 x4 1TB P3 Plus',
+            marca: 'Crucial',
+            categoria: 'Computación y Redes',
+            especificaciones: 'Formato M.2 2280, lectura secuencial hasta 5000 MB/s, escritura 3600 MB/s, ideal para laptops y PCs de alto rendimiento.',
+            ubicacionAlmacen: 'Zona B - Pasillo 1 - Rack 01',
+            stockActual: 14,
+            stockMinimo: 4,
+            precioUSD: 68.00,
+            imagen: 'https://upload.wikimedia.org/wikipedia/commons/e/ed/1TB_2280_NVME_SSD.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/NVMe_SSd.jpg/960px-NVMe_SSd.jpg'
+          },
+          {
+            id: 8,
+            sku: 'VE-PCNT-002',
+            nombre: 'Memoria RAM DDR4 16GB (2x8GB) 3200MHz Vengeance LPX',
+            marca: 'Corsair',
+            categoria: 'Computación y Redes',
+            especificaciones: 'Kit Dual Channel 16GB, frecuencia 3200MHz CL16, disipador de aluminio anodizado de perfil bajo, soporte XMP 2.0.',
+            ubicacionAlmacen: 'Zona B - Pasillo 1 - Rack 03',
+            stockActual: 19,
+            stockMinimo: 5,
+            precioUSD: 46.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/DDR4_Ram_IMGP5859_smial_wp.jpg/960px-DDR4_Ram_IMGP5859_smial_wp.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/DDR4_DIMM_4GB_-2133_IMGP5813_smial_wp.jpg/960px-DDR4_DIMM_4GB_-2133_IMGP5813_smial_wp.jpg'
+          },
+          {
+            id: 9,
+            sku: 'VE-PCNT-003',
+            nombre: 'Router Wi-Fi 6 Doble Banda AX3000 4 Antenas Gigabit',
+            marca: 'ASUS',
+            categoria: 'Computación y Redes',
+            especificaciones: 'Velocidad combinada hasta 3000 Mbps, soporte OFDMA y MU-MIMO, 4 puertos LAN Gigabit y seguridad AiProtection.',
+            ubicacionAlmacen: 'Zona B - Pasillo 2 - Rack 02',
+            stockActual: 8,
+            stockMinimo: 3,
+            precioUSD: 95.00,
+            imagen: 'https://upload.wikimedia.org/wikipedia/commons/e/e5/Dlink_wireless_router.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wi-fi_router.jpg/960px-Wi-fi_router.jpg'
+          },
+          {
+            id: 10,
+            sku: 'VE-PCNT-004',
+            nombre: 'Monitor LED 24" IPS Full HD 100Hz Sin Marcos',
+            marca: 'ASUS',
+            categoria: 'Computación y Redes',
+            especificaciones: 'Panel IPS 1920x1080 antirreflejo, tasa de refresco 100Hz, 1ms MPRT, puertos HDMI y VGA, filtro de luz azul.',
+            ubicacionAlmacen: 'Zona B - Pasillo 3 - Rack 01',
+            stockActual: 6,
+            stockMinimo: 3,
+            precioUSD: 142.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Computer_monitor.jpg/960px-Computer_monitor.jpg',
+            imagenAlternativa: '/src/assets/images/prod_mechanical_keyboard_monitor_1795910954617.jpg'
+          },
+          {
+            id: 11,
+            sku: 'VE-PCNT-005',
+            nombre: 'Teclado Mecánico Compacto TKL Switch Marrón Retroiluminado',
+            marca: 'Keychron',
+            categoria: 'Computación y Redes',
+            especificaciones: 'Layout 87 teclas con interruptores mecánicos hot-swappable, conexión USB-C mallada, chasis reforzado.',
+            ubicacionAlmacen: 'Zona B - Pasillo 2 - Rack 06',
+            stockActual: 11,
+            stockMinimo: 4,
+            precioUSD: 64.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Keychron_K4_mechanical_keyboard.jpg/960px-Keychron_K4_mechanical_keyboard.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mechanical_Keyboard.jpg/960px-Mechanical_Keyboard.jpg'
+          },
+          {
+            id: 12,
+            sku: 'VE-HOGAR-001',
+            nombre: 'Freidora de Aire Digital 5 Litros Panel Táctil 1700W',
+            marca: 'Philips',
+            categoria: 'Electrodomésticos y Línea Menor',
+            especificaciones: 'Capacidad familiar 5L, 8 programas predefinidos, rango térmico 80°C-200°C, cesta antiadherente desmontable 110V.',
+            ubicacionAlmacen: 'Zona C - Pasillo 1 - Rack 02',
+            stockActual: 9,
+            stockMinimo: 3,
+            precioUSD: 118.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Airfryer.jpg/960px-Airfryer.jpg',
+            imagenAlternativa: '/src/assets/images/prod_kitchen_appliances_1795910954279.jpg'
+          },
+          {
+            id: 13,
+            sku: 'VE-HOGAR-002',
+            nombre: 'Licuadora Profesional Alto Rendimiento 1200W Vaso Vidrio',
+            marca: 'Ninja',
+            categoria: 'Electrodomésticos y Línea Menor',
+            especificaciones: 'Motor de 1200W triturador de hielo, jarra de vidrio templado de 1.8L, 6 cuchillas de acero inoxidable, 3 velocidades + pulso.',
+            ubicacionAlmacen: 'Zona C - Pasillo 1 - Rack 05',
+            stockActual: 7,
+            stockMinimo: 3,
+            precioUSD: 105.00,
+            imagen: 'https://upload.wikimedia.org/wikipedia/commons/0/06/ElectricBlender.jpg',
+            imagenAlternativa: '/src/assets/images/prod_kitchen_appliances_1795910954279.jpg'
+          },
+          {
+            id: 14,
+            sku: 'VE-HOGAR-003',
+            nombre: 'Microondas Digital 20 Litros 700W Frente Acero Inoxidable',
+            marca: 'Oster',
+            categoria: 'Electrodomésticos y Línea Menor',
+            especificaciones: '10 niveles de potencia, descongelamiento por peso y tiempo, plato giratorio de 25.5 cm, bloqueo infantil, 110V/60Hz.',
+            ubicacionAlmacen: 'Zona C - Pasillo 2 - Rack 01',
+            stockActual: 3,
+            stockMinimo: 4,
+            precioUSD: 92.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Microwave_oven.jpg/960px-Microwave_oven.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Airfryer.jpg/960px-Airfryer.jpg'
+          },
+          {
+            id: 15,
+            sku: 'VE-HOGAR-004',
+            nombre: 'Cafetera Eléctrica Programable 12 Tazas Filtro Permanente',
+            marca: 'Hamilton Beach',
+            categoria: 'Electrodomésticos y Línea Menor',
+            especificaciones: 'Reloj digital programable 24h, selector de intensidad regular/fuerte, pausa automática al servir, jarra térmica de vidrio.',
+            ubicacionAlmacen: 'Zona C - Pasillo 2 - Rack 03',
+            stockActual: 16,
+            stockMinimo: 4,
+            precioUSD: 48.50,
+            imagen: 'https://upload.wikimedia.org/wikipedia/commons/6/62/Coffee_maker.jpg',
+            imagenAlternativa: '/src/assets/images/prod_kitchen_appliances_1795910954279.jpg'
+          },
+          {
+            id: 16,
+            sku: 'VE-HOGAR-005',
+            nombre: 'Protector de Voltaje Inteligente para Nevera 1800W',
+            marca: 'Exceline',
+            categoria: 'Electrodomésticos y Línea Menor',
+            especificaciones: 'Protección contra alto/bajo voltaje (90V-135V), ciclo de espera de 3 minutos para compresores, indicador LED de estado.',
+            ubicacionAlmacen: 'Zona C - Pasillo 3 - Rack 01',
+            stockActual: 32,
+            stockMinimo: 8,
+            precioUSD: 19.90,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Stabilizer.JPG/960px-Stabilizer.JPG',
+            imagenAlternativa: 'https://upload.wikimedia.org/wikipedia/commons/e/e1/Surge_protector.jpg'
+          },
+          {
+            id: 17,
+            sku: 'VE-ENER-001',
+            nombre: 'UPS / Regulador de Voltaje Interactivo 1200VA con LCD',
+            marca: 'APC',
+            categoria: 'Energía y Seguridad Electrónica',
+            especificaciones: 'Capacidad 1200VA / 650W, 6 tomas protegidas con respaldo de batería, regulación automática AVR y pantalla LCD de carga.',
+            ubicacionAlmacen: 'Zona D - Pasillo 1 - Rack 01',
+            stockActual: 10,
+            stockMinimo: 4,
+            precioUSD: 129.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/UPS_-_uninterruptible_power_supply.JPG/960px-UPS_-_uninterruptible_power_supply.JPG',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Uninterruptible_power_supply.jpg/960px-Uninterruptible_power_supply.jpg'
+          },
+          {
+            id: 18,
+            sku: 'VE-ENER-002',
+            nombre: 'Cámara de Seguridad Wi-Fi 360° Full HD 1080p Visión Nocturna',
+            marca: 'TP-Link Tapo',
+            categoria: 'Energía y Seguridad Electrónica',
+            especificaciones: 'Rotación horizontal 360° y vertical 114°, audio bidireccional, detección de movimiento con alerta móvil, ranura microSD.',
+            ubicacionAlmacen: 'Zona D - Pasillo 1 - Rack 04',
+            stockActual: 21,
+            stockMinimo: 6,
+            precioUSD: 39.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/CCTV_Security_cameras.jpg/960px-CCTV_Security_cameras.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/CCTV_dome_camera_subway_Rotterdam.jpg/960px-CCTV_dome_camera_subway_Rotterdam.jpg'
+          },
+          {
+            id: 19,
+            sku: 'VE-ENER-003',
+            nombre: 'Estación de Energía Portátil 300Wh LiFePO4 + Panel Solar 60W',
+            marca: 'EcoFlow',
+            categoria: 'Energía y Seguridad Electrónica',
+            especificaciones: 'Batería LiFePO4 de larga vida, 2 salidas AC 110V onda pura (300W), puertos USB-C PD 100W y panel solar plegable incluido.',
+            ubicacionAlmacen: 'Zona D - Pasillo 2 - Rack 02',
+            stockActual: 2,
+            stockMinimo: 2,
+            precioUSD: 285.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Solar_panel_energy_control_unit.jpg/960px-Solar_panel_energy_control_unit.jpg',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Solar_panel.jpg/960px-Solar_panel.jpg'
+          },
+          {
+            id: 20,
+            sku: 'VE-ENER-004',
+            nombre: 'Protector de Sobretensión Integral Residencial 120V/240V',
+            marca: 'Forza',
+            categoria: 'Energía y Seguridad Electrónica',
+            especificaciones: 'Supresor de picos para tablero principal o equipos sensibles, corte automático por falla eléctrica, montaje riel DIN.',
+            ubicacionAlmacen: 'Zona D - Pasillo 2 - Rack 05',
+            stockActual: 12,
+            stockMinimo: 3,
+            precioUSD: 54.00,
+            imagen: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Power_strip.JPG/960px-Power_strip.JPG',
+            imagenAlternativa: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/7812_voltage_regulator.jpg/960px-7812_voltage_regulator.jpg'
+          }
+        ];
+
+        // State
+        let state = {
+          bcvRate: DEFAULT_BCV_RATE,
+          inventory: [],
+          cart: [],
+          kardex: [],
+          searchQuery: '',
+          activeCategory: 'Todas',
+          onlyAvailable: false,
+          wmsSearch: '',
+          wmsCategory: 'Todas',
+          wmsAlertOnly: false,
+          deliveryMethod: 'retiro',
+          courier: 'MRW'
+        };
+
+        // Two-stage real photo fallback: first tries product's alternative real photo URL, then hides broken img and shows clean text label
+        window.handleImgError = function (imgEl, productId) {
+          if (productId === 0) {
+            if (imgEl.dataset.altTried !== '1') {
+              imgEl.dataset.altTried = '1';
+              imgEl.src = 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Computer_monitor.jpg/960px-Computer_monitor.jpg';
+              return;
+            }
+            imgEl.onerror = null;
+            imgEl.style.display = 'none';
+            const fb = imgEl.parentElement && imgEl.parentElement.querySelector('.photo-fallback-label');
+            if (fb) fb.classList.add('visible');
+            return;
+          }
+
+          const prod = state.inventory.find((p) => p.id === productId);
+          if (prod && prod.imagenAlternativa && imgEl.dataset.altTried !== '1' && imgEl.src !== prod.imagenAlternativa) {
+            imgEl.dataset.altTried = '1';
+            imgEl.src = prod.imagenAlternativa;
+            return;
+          }
+
+          imgEl.onerror = null;
+          imgEl.style.display = 'none';
+          const fallbackEl = imgEl.parentElement && imgEl.parentElement.querySelector('.photo-fallback-label');
+          if (fallbackEl) fallbackEl.classList.add('visible');
+        };
+
+        // Venezuelan Currency Formatting (dot thousands, comma decimals)
+        function formatNumberVE(value) {
+          const num = Number(value) || 0;
+          const fixed = num.toFixed(2);
+          const parts = fixed.split('.');
+          const intPart = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+          return intPart + ',' + parts[1];
+        }
+
+        function formatUSD(usd) {
+          return '$ ' + formatNumberVE(usd);
+        }
+
+        function formatVES(usd, rate) {
+          const activeRate = typeof rate === 'number' ? rate : state.bcvRate;
+          return 'Bs. ' + formatNumberVE(usd * activeRate);
+        }
+
+        function escapeHtml(str) {
+          return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+        }
+
+        function getTimeString() {
+          const now = new Date();
+          return now.toLocaleTimeString('es-VE', { hour12: false });
+        }
+
+        // Logistics Status Helper
+        function getStockStatus(product) {
+          if (product.stockActual <= 0) {
+            return {
+              code: 'agotado',
+              label: 'Agotado',
+              cssClass: 'status-danger',
+              icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></svg>'
+            };
+          }
+          if (product.stockActual <= product.stockMinimo) {
+            return {
+              code: 'critico',
+              label: 'Pocas unidades (Stock crítico)',
+              cssClass: 'status-warn',
+              icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4M12 17h.01"/></svg>'
+            };
+          }
+          return {
+            code: 'disponible',
+            label: 'Disponible',
+            cssClass: 'status-ok',
+            icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>'
+          };
+        }
+
+        // Persistence
+        function loadState() {
+          try {
+            const savedRate = parseFloat(localStorage.getItem(STORAGE_KEYS.BCV_RATE));
+            if (!isNaN(savedRate) && savedRate > 0) {
+              state.bcvRate = savedRate;
+            }
+
+            const savedInv = localStorage.getItem(STORAGE_KEYS.INVENTORY);
+            if (savedInv) {
+              const parsed = JSON.parse(savedInv);
+              if (Array.isArray(parsed) && parsed.length >= 18) {
+                state.inventory = parsed.map((item) => {
+                  const base = INITIAL_CATALOG.find((b) => b.id === item.id || b.sku === item.sku);
+                  return {
+                    ...item,
+                    imagen: item.imagen && !item.imagen.startsWith('data:image/svg') ? item.imagen : (base ? base.imagen : ''),
+                    imagenAlternativa: item.imagenAlternativa || (base ? base.imagenAlternativa : '')
+                  };
+                });
+              } else {
+                state.inventory = structuredClone(INITIAL_CATALOG);
+              }
+            } else {
+              state.inventory = structuredClone(INITIAL_CATALOG);
+            }
+
+            const savedCart = localStorage.getItem(STORAGE_KEYS.CART);
+            if (savedCart) {
+              const parsedCart = JSON.parse(savedCart);
+              if (Array.isArray(parsedCart)) {
+                state.cart = parsedCart;
+              }
+            }
+
+            const savedKardex = localStorage.getItem(STORAGE_KEYS.KARDEX);
+            if (savedKardex) {
+              const parsedKardex = JSON.parse(savedKardex);
+              if (Array.isArray(parsedKardex)) {
+                state.kardex = parsedKardex;
+              }
+            }
+          } catch (e) {
+            state.inventory = structuredClone(INITIAL_CATALOG);
+            state.cart = [];
+            state.kardex = [];
+          }
+
+          if (state.kardex.length === 0) {
+            state.kardex = [
+              {
+                id: Date.now(),
+                hora: getTimeString(),
+                sku: 'SISTEMA',
+                producto: 'Inventario inicial de almacén',
+                tipo: 'Apertura de sistema',
+                cantidad: '20 SKUs',
+                stockFinal: '-'
+              }
+            ];
+            saveKardex();
+          }
+          syncCartWithStock();
+        }
+
+        function saveInventory() {
+          localStorage.setItem(STORAGE_KEYS.INVENTORY, JSON.stringify(state.inventory));
+        }
+
+        function saveCart() {
+          localStorage.setItem(STORAGE_KEYS.CART, JSON.stringify(state.cart));
+        }
+
+        function saveKardex() {
+          localStorage.setItem(STORAGE_KEYS.KARDEX, JSON.stringify(state.kardex.slice(0, 80)));
+        }
+
+        function saveBcvRate() {
+          localStorage.setItem(STORAGE_KEYS.BCV_RATE, String(state.bcvRate));
+        }
+
+        function pushKardex(sku, producto, tipo, cantidadDelta, stockFinal) {
+          const formattedDelta =
+            typeof cantidadDelta === 'number'
+              ? (cantidadDelta > 0 ? '+' + cantidadDelta : String(cantidadDelta))
+              : String(cantidadDelta);
+
+          state.kardex.unshift({
+            id: Date.now() + Math.random(),
+            hora: getTimeString(),
+            sku,
+            producto,
+            tipo,
+            cantidad: formattedDelta,
+            stockFinal
+          });
+          if (state.kardex.length > 80) state.kardex.length = 80;
+          saveKardex();
+        }
+
+        function syncCartWithStock() {
+          state.cart = state.cart
+            .map((item) => {
+              const prod = state.inventory.find((p) => p.id === item.id);
+              if (!prod || prod.stockActual <= 0) return null;
+              return { id: item.id, qty: Math.min(item.qty, prod.stockActual) };
+            })
+            .filter(Boolean);
+          saveCart();
+        }
+
+        // Toast notification
+        function showToast(message) {
+          const stack = document.getElementById('toastStack');
+          const el = document.createElement('div');
+          el.className = 'toast-item';
+          el.textContent = message;
+          stack.appendChild(el);
+          setTimeout(() => {
+            el.remove();
+          }, 2800);
+        }
+
+        // Render Header Info
+        function renderHeader() {
+          document.getElementById('headerBcvValue').textContent = 'Bs. ' + formatNumberVE(state.bcvRate);
+          const totalItems = state.cart.reduce((acc, item) => acc + item.qty, 0);
+          document.getElementById('headerCartCount').textContent = String(totalItems);
+          document.getElementById('heroSkusCount').textContent = state.inventory.length + ' referencias';
+        }
+
+        // Render Category Filter Tabs + WMS Select
+        function renderCategories() {
+          const tabsContainer = document.getElementById('categoryTabs');
+          const allCats = ['Todas', ...CATEGORIES];
+
+          tabsContainer.innerHTML = allCats
+            .map((cat) => {
+              const activeClass = state.activeCategory === cat ? 'active' : '';
+              return `<button type="button" class="cat-tab ${activeClass}" role="tab" aria-selected="${
+                state.activeCategory === cat
+              }" data-category="${escapeHtml(cat)}">${escapeHtml(cat)}</button>`;
+            })
+            .join('');
+
+          const wmsSelect = document.getElementById('wmsCategoryFilter');
+          wmsSelect.innerHTML = allCats
+            .map(
+              (cat) =>
+                `<option value="${escapeHtml(cat)}" ${state.wmsCategory === cat ? 'selected' : ''}>${
+                  cat === 'Todas' ? 'Todas las categorías' : escapeHtml(cat)
+                }</option>`
+            )
+            .join('');
+        }
+
+        // Render Product Catalog
+        function renderCatalog() {
+          const grid = document.getElementById('productGrid');
+          const q = state.searchQuery.trim().toLowerCase();
+
+          const filtered = state.inventory.filter((p) => {
+            if (state.activeCategory !== 'Todas' && p.categoria !== state.activeCategory) return false;
+            if (state.onlyAvailable && p.stockActual <= 0) return false;
+            if (q) {
+              const haystack = `${p.nombre} ${p.marca} ${p.categoria} ${p.sku}`.toLowerCase();
+              if (!haystack.includes(q)) return false;
+            }
+            return true;
+          });
+
+          document.getElementById('catalogCountText').textContent =
+            `Mostrando ${filtered.length} de ${state.inventory.length} SKUs`;
+
+          if (filtered.length === 0) {
+            grid.innerHTML = `
+              <div class="empty-state">
+                <h3>No encontramos productos con ese filtro</h3>
+                <p>Prueba ajustando el término de búsqueda, seleccionando otra categoría o desactivando "Solo disponibles".</p>
+                <button type="button" id="resetCatalogFiltersBtn" class="btn-secondary">Mostrar todo el catálogo</button>
+              </div>
+            `;
+            document.getElementById('resetCatalogFiltersBtn').addEventListener('click', () => {
+              state.searchQuery = '';
+              state.activeCategory = 'Todas';
+              state.onlyAvailable = false;
+              document.getElementById('searchInput').value = '';
+              document.getElementById('onlyAvailableCheckbox').checked = false;
+              renderCategories();
+              renderCatalog();
+            });
+            return;
+          }
+
+          grid.innerHTML = filtered
+            .map((p) => {
+              const st = getStockStatus(p);
+              const isOut = p.stockActual <= 0;
+              const stockText = isOut
+                ? 'Agotado'
+                : `${st.label} · ${p.stockActual} und.`;
+
+              return `
+                <article class="product-card" data-product-id="${p.id}">
+                  <div class="card-media">
+                    <img
+                      src="${escapeHtml(p.imagen)}"
+                      alt="${escapeHtml(p.nombre)}"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                      onerror="window.handleImgError(this, ${p.id})"
+                    />
+                    <div class="photo-fallback-label">
+                      <span class="photo-fallback-sku">${escapeHtml(p.sku)}</span>
+                      <span class="photo-fallback-name">${escapeHtml(p.nombre)}</span>
+                      <span class="photo-fallback-brand">${escapeHtml(p.marca)}</span>
+                    </div>
+                  </div>
+                  <div class="card-body">
+                    <div class="card-meta-line">
+                      <span>${escapeHtml(p.marca)}</span>
+                      <span aria-hidden="true">&middot;</span>
+                      <span class="card-meta-sku">${escapeHtml(p.sku)}</span>
+                    </div>
+                    <h3 class="card-title">${escapeHtml(p.nombre)}</h3>
+                    <p class="card-specs">${escapeHtml(p.especificaciones)}</p>
+
+                    <div class="card-stock-row ${st.cssClass}">
+                      ${st.icon}
+                      <span>${escapeHtml(stockText)}</span>
+                    </div>
+
+                    <div class="card-pricing">
+                      <span class="price-usd">${formatUSD(p.precioUSD)}</span>
+                      <span class="price-ves">${formatVES(p.precioUSD)}</span>
+                    </div>
+
+                    <div class="card-actions">
+                      <button type="button" class="btn-card-detail" data-quick-view="${p.id}">Vista rápida</button>
+                      <button
+                        type="button"
+                        class="btn-card-add"
+                        data-add-cart="${p.id}"
+                        ${isOut ? 'disabled' : ''}
+                      >
+                        ${isOut ? 'Sin stock' : 'Agregar al carrito'}
+                      </button>
+                    </div>
+                  </div>
+                </article>
+              `;
+            })
+            .join('');
+        }
+
+        // Cart Actions
+        function addToCart(productId, qtyToAdd) {
+          const prod = state.inventory.find((p) => p.id === productId);
+          if (!prod || prod.stockActual <= 0) {
+            showToast('Producto agotado en almacén.');
+            return;
+          }
+
+          const existing = state.cart.find((c) => c.id === productId);
+          const currentQty = existing ? existing.qty : 0;
+          const nextQty = currentQty + qtyToAdd;
+
+          if (nextQty > prod.stockActual) {
+            showToast(`Stock máximo disponible para ${prod.sku}: ${prod.stockActual} und.`);
+            if (existing) {
+              existing.qty = prod.stockActual;
+            } else {
+              state.cart.push({ id: productId, qty: prod.stockActual });
+            }
+          } else {
+            if (existing) {
+              existing.qty = nextQty;
+            } else {
+              state.cart.push({ id: productId, qty: qtyToAdd });
+            }
+            showToast(`Agregado: ${prod.nombre}`);
+          }
+
+          saveCart();
+          renderHeader();
+          renderCartDrawer();
+        }
+
+        function updateCartItemQty(productId, delta) {
+          const prod = state.inventory.find((p) => p.id === productId);
+          const item = state.cart.find((c) => c.id === productId);
+          if (!item || !prod) return;
+
+          const nextQty = item.qty + delta;
+          if (nextQty <= 0) {
+            state.cart = state.cart.filter((c) => c.id !== productId);
+          } else if (nextQty > prod.stockActual) {
+            showToast(`Solo hay ${prod.stockActual} unidades en stock.`);
+            item.qty = prod.stockActual;
+          } else {
+            item.qty = nextQty;
+          }
+          saveCart();
+          renderHeader();
+          renderCartDrawer();
+        }
+
+        function removeFromCart(productId) {
+          state.cart = state.cart.filter((c) => c.id !== productId);
+          saveCart();
+          renderHeader();
+          renderCartDrawer();
+        }
+
+        // Quick View Modal
+        let activeQuickViewId = null;
+        function openQuickView(productId) {
+          const prod = state.inventory.find((p) => p.id === productId);
+          if (!prod) return;
+          activeQuickViewId = productId;
+          const st = getStockStatus(prod);
+          const isOut = prod.stockActual <= 0;
+
+          const body = document.getElementById('quickViewBody');
+          body.innerHTML = `
+            <div class="pdp-grid">
+              <div class="pdp-media">
+                <img
+                  src="${escapeHtml(prod.imagen)}"
+                  alt="${escapeHtml(prod.nombre)}"
+                  referrerpolicy="no-referrer"
+                  onerror="window.handleImgError(this, ${prod.id})"
+                />
+                <div class="photo-fallback-label">
+                  <span class="photo-fallback-sku">${escapeHtml(prod.sku)}</span>
+                  <span class="photo-fallback-name">${escapeHtml(prod.nombre)}</span>
+                  <span class="photo-fallback-brand">${escapeHtml(prod.marca)}</span>
+                </div>
+              </div>
+              <div class="pdp-info">
+                <div class="card-meta-line">
+                  <span>${escapeHtml(prod.categoria)}</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span class="card-meta-sku">${escapeHtml(prod.sku)}</span>
+                </div>
+                <h3 style="font-size:21px; line-height:1.25;">${escapeHtml(prod.nombre)}</h3>
+                <div style="font-size:13.5px; color:var(--ink-secondary);">Marca: <strong>${escapeHtml(prod.marca)}</strong></div>
+
+                <div class="pdp-spec-box">
+                  <div><strong>Especificaciones técnicas:</strong> ${escapeHtml(prod.especificaciones)}</div>
+                  <div><strong>Ubicación de despacho:</strong> <span class="mono">${escapeHtml(prod.ubicacionAlmacen)}</span></div>
+                </div>
+
+                <div class="card-stock-row ${st.cssClass}" style="margin-top:0; padding-top:0;">
+                  ${st.icon}
+                  <span>${isOut ? 'Agotado actualmente' : `${st.label} · ${prod.stockActual} unidades disponibles`}</span>
+                </div>
+
+                <div style="display:flex; align-items:baseline; gap:14px; padding-block:8px; border-top:1px solid var(--border-hairline); border-bottom:1px solid var(--border-hairline);">
+                  <span class="price-usd" style="font-size:24px;">${formatUSD(prod.precioUSD)}</span>
+                  <span class="price-ves" style="font-size:15px;">${formatVES(prod.precioUSD)}</span>
+                </div>
+
+                <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding-top:4px;">
+                  <div class="qty-stepper" aria-label="Selector de cantidad">
+                    <button type="button" id="qvMinusBtn" ${isOut ? 'disabled' : ''}>-</button>
+                    <span id="qvQtyVal">${isOut ? 0 : 1}</span>
+                    <button type="button" id="qvPlusBtn" ${isOut ? 'disabled' : ''}>+</button>
+                  </div>
+                  <button type="button" id="qvAddBtn" class="btn-primary" style="flex:1;" ${isOut ? 'disabled' : ''}>
+                    ${isOut ? 'Producto Agotado' : 'Agregar al carrito'}
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+
+          if (!isOut) {
+            let selectedQty = 1;
+            const qtySpan = document.getElementById('qvQtyVal');
+            document.getElementById('qvMinusBtn').addEventListener('click', () => {
+              if (selectedQty > 1) {
+                selectedQty -= 1;
+                qtySpan.textContent = String(selectedQty);
+              }
+            });
+            document.getElementById('qvPlusBtn').addEventListener('click', () => {
+              if (selectedQty < prod.stockActual) {
+                selectedQty += 1;
+                qtySpan.textContent = String(selectedQty);
+              } else {
+                showToast(`Máximo disponible en almacén: ${prod.stockActual} und.`);
+              }
+            });
+            document.getElementById('qvAddBtn').addEventListener('click', () => {
+              addToCart(prod.id, selectedQty);
+              closeModal('quickViewModal');
+              openCartDrawer();
+            });
+          }
+
+          openModal('quickViewModal');
+        }
+
+        // Render Cart Drawer
+        function renderCartDrawer() {
+          const body = document.getElementById('cartDrawerBody');
+          const footer = document.getElementById('cartDrawerFooter');
+
+          if (state.cart.length === 0) {
+            body.innerHTML = `
+              <div style="text-align:center; padding:48px 16px; color:var(--ink-secondary);">
+                <p style="font-size:16px; font-weight:600; color:var(--ink-primary); margin-bottom:6px;">Tu carrito está vacío</p>
+                <p style="font-size:14px; margin-bottom:18px;">Agrega componentes, equipos o electrodomésticos del catálogo para simular tu pedido.</p>
+                <button type="button" id="emptyCartBrowseBtn" class="btn-secondary">Explorar catálogo</button>
+              </div>
+            `;
+            footer.innerHTML = '';
+            document.getElementById('emptyCartBrowseBtn').addEventListener('click', closeCartDrawer);
+            return;
+          }
+
+          let subtotalUSD = 0;
+          const itemsHtml = state.cart
+            .map((entry) => {
+              const prod = state.inventory.find((p) => p.id === entry.id);
+              if (!prod) return '';
+              const lineUSD = prod.precioUSD * entry.qty;
+              subtotalUSD += lineUSD;
+
+              return `
+                <div class="cart-item">
+                  <div class="cart-item-img">
+                    <img
+                      src="${escapeHtml(prod.imagen)}"
+                      alt="${escapeHtml(prod.nombre)}"
+                      referrerpolicy="no-referrer"
+                      onerror="window.handleImgError(this, ${prod.id})"
+                    />
+                    <div class="photo-fallback-label">
+                      <span class="photo-fallback-sku">${escapeHtml(prod.sku)}</span>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="cart-item-top">
+                      <div>
+                        <div class="cart-item-name">${escapeHtml(prod.nombre)}</div>
+                        <div class="mono" style="font-size:11.5px; color:var(--ink-muted);">${escapeHtml(prod.sku)} &middot; Stock: ${prod.stockActual}</div>
+                      </div>
+                      <button type="button" class="cart-remove-btn" data-remove-cart="${prod.id}">Quitar</button>
+                    </div>
+                    <div class="cart-item-bottom">
+                      <div class="cart-mini-stepper">
+                        <button type="button" data-cart-minus="${prod.id}">-</button>
+                        <span>${entry.qty}</span>
+                        <button type="button" data-cart-plus="${prod.id}">+</button>
+                      </div>
+                      <div style="text-align:right;">
+                        <div class="mono" style="font-size:13.5px; font-weight:600;">${formatUSD(lineUSD)}</div>
+                        <div class="mono" style="font-size:11.5px; color:var(--ink-muted);">${formatVES(lineUSD)}</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              `;
+            })
+            .join('');
+
+          const deliveryHtml = `
+            <div class="form-section">
+              <div class="form-section-title">Modalidad de entrega</div>
+              <label class="radio-option">
+                <input type="radio" name="deliveryMethod" value="retiro" ${state.deliveryMethod === 'retiro' ? 'checked' : ''} />
+                <div>
+                  <div style="font-weight:600;">Retiro en Almacén / Tienda</div>
+                  <div style="font-size:12px; color:var(--ink-muted);">Boleíta Sur, Caracas · Listo en 2 horas</div>
+                </div>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="deliveryMethod" value="envio" ${state.deliveryMethod === 'envio' ? 'checked' : ''} />
+                <div>
+                  <div style="font-weight:600;">Envío Nacional (MRW / Zoom / Tealca)</div>
+                  <div style="font-size:12px; color:var(--ink-muted);">Cobro en destino asegurado a nivel nacional</div>
+                </div>
+              </label>
+
+              ${
+                state.deliveryMethod === 'envio'
+                  ? `
+                    <div class="field-group" style="margin-top:4px;">
+                      <label for="courierSelect">Empresa de encomienda</label>
+                      <select id="courierSelect" class="field-input">
+                        <option value="MRW" ${state.courier === 'MRW' ? 'selected' : ''}>MRW Venezuela</option>
+                        <option value="Zoom" ${state.courier === 'Zoom' ? 'selected' : ''}>Grupo Zoom</option>
+                        <option value="Tealca" ${state.courier === 'Tealca' ? 'selected' : ''}>Tealca</option>
+                      </select>
+                    </div>
+                    <div class="field-group">
+                      <label for="shippingDestInput">Estado, ciudad y oficina / dirección</label>
+                      <input type="text" id="shippingDestInput" class="field-input" placeholder="Ej. Valencia, Carabobo — Agencia MRW Av. Bolívar" required />
+                    </div>
+                  `
+                  : ''
+              }
+            </div>
+
+            <div class="form-section">
+              <div class="form-section-title">Datos para orden de despacho</div>
+              <div class="field-group">
+                <label for="custNameInput">Nombre completo o Razón Social</label>
+                <input type="text" id="custNameInput" class="field-input" placeholder="Ej. Carlos Mendoza" required />
+              </div>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+                <div class="field-group">
+                  <label for="custIdInput">Cédula / RIF</label>
+                  <input type="text" id="custIdInput" class="field-input mono" placeholder="V-19.450.210" required />
+                </div>
+                <div class="field-group">
+                  <label for="custPhoneInput">Teléfono</label>
+                  <input type="tel" id="custPhoneInput" class="field-input mono" placeholder="0414-0000000" required />
+                </div>
+              </div>
+            </div>
+          `;
+
+          body.innerHTML = itemsHtml + deliveryHtml;
+
+          const ivaUSD = subtotalUSD * IVA_RATE;
+          const totalUSD = subtotalUSD + ivaUSD;
+
+          footer.innerHTML = `
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span class="mono">${formatUSD(subtotalUSD)} &middot; ${formatVES(subtotalUSD)}</span>
+            </div>
+            <div class="summary-row">
+              <span>IVA (16%)</span>
+              <span class="mono">${formatUSD(ivaUSD)} &middot; ${formatVES(ivaUSD)}</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total USD</span>
+              <span class="mono">${formatUSD(totalUSD)}</span>
+            </div>
+            <div class="summary-row total" style="border-top:0; padding-top:0; color:var(--accent);">
+              <span>Total Bolívares (BCV Bs. ${formatNumberVE(state.bcvRate)})</span>
+              <span class="mono">${formatVES(totalUSD)}</span>
+            </div>
+            <button type="button" id="checkoutSubmitBtn" class="btn-primary" style="width:100%; margin-top:6px;">
+              Confirmar pedido y generar orden
+            </button>
+          `;
+
+          // Wire delivery radios & courier
+          body.querySelectorAll('input[name="deliveryMethod"]').forEach((radio) => {
+            radio.addEventListener('change', (e) => {
+              state.deliveryMethod = e.target.value;
+              renderCartDrawer();
+            });
+          });
+          const courierSel = document.getElementById('courierSelect');
+          if (courierSel) {
+            courierSel.addEventListener('change', (e) => {
+              state.courier = e.target.value;
+            });
+          }
+
+          document.getElementById('checkoutSubmitBtn').addEventListener('click', () => {
+            processCheckout(subtotalUSD, ivaUSD, totalUSD);
+          });
+        }
+
+        function processCheckout(subtotalUSD, ivaUSD, totalUSD) {
+          const custName = (document.getElementById('custNameInput')?.value || '').trim() || 'Cliente de Contado';
+          const custId = (document.getElementById('custIdInput')?.value || '').trim() || 'V-00.000.000';
+          const custPhone = (document.getElementById('custPhoneInput')?.value || '').trim() || '0412-0000000';
+          const shippingDest =
+            state.deliveryMethod === 'envio'
+              ? (document.getElementById('shippingDestInput')?.value || '').trim() || `Agencia ${state.courier} Nacional`
+              : 'Almacén Central Boleíta Sur, Caracas';
+
+          // Verify stock availability right before deducting
+          for (const entry of state.cart) {
+            const prod = state.inventory.find((p) => p.id === entry.id);
+            if (!prod || prod.stockActual < entry.qty) {
+              showToast(`Stock insuficiente para ${prod ? prod.nombre : 'producto'}.`);
+              syncCartWithStock();
+              renderCartDrawer();
+              return;
+            }
+          }
+
+          const orderNumber = 'ORD-VE-' + String(Math.floor(100000 + Math.random() * 900000));
+          const orderItems = [];
+
+          // Deduct stock & record Kardex exits
+          for (const entry of state.cart) {
+            const prod = state.inventory.find((p) => p.id === entry.id);
+            prod.stockActual -= entry.qty;
+            pushKardex(
+              prod.sku,
+              prod.nombre,
+              `Salida por Venta (${orderNumber})`,
+              -entry.qty,
+              prod.stockActual
+            );
+            orderItems.push({
+              sku: prod.sku,
+              nombre: prod.nombre,
+              ubicacion: prod.ubicacionAlmacen,
+              qty: entry.qty,
+              unitUSD: prod.precioUSD,
+              lineUSD: prod.precioUSD * entry.qty
+            });
+          }
+
+          state.cart = [];
+          saveInventory();
+          saveCart();
+          renderHeader();
+          renderCatalog();
+          renderCartDrawer();
+          renderWarehousePanel();
+          closeCartDrawer();
+
+          // Render Order Dispatch Receipt
+          const deliveryLabel =
+            state.deliveryMethod === 'envio'
+              ? `Envío Nacional vía ${state.courier}`
+              : 'Retiro en Almacén / Tienda';
+
+          const receiptBody = document.getElementById('receiptBody');
+          receiptBody.innerHTML = `
+            <div style="display:flex; flex-direction:column; gap:16px;">
+              <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+                <div>
+                  <div style="font-size:12px; color:var(--ink-muted);">Número de Orden de Despacho</div>
+                  <div class="mono" style="font-size:20px; font-weight:700; color:var(--accent);">${escapeHtml(orderNumber)}</div>
+                </div>
+                <div style="text-align:right;">
+                  <div style="font-size:12px; color:var(--ink-muted);">Fecha y Hora</div>
+                  <div class="mono" style="font-size:13px;">${new Date().toLocaleDateString('es-VE')} &middot; ${getTimeString()}</div>
+                </div>
+              </div>
+
+              <div class="receipt-box">
+                <div class="receipt-meta-grid">
+                  <div><strong>Cliente:</strong> ${escapeHtml(custName)}</div>
+                  <div><strong>C.I. / RIF:</strong> <span class="mono">${escapeHtml(custId)}</span></div>
+                  <div><strong>Teléfono:</strong> <span class="mono">${escapeHtml(custPhone)}</span></div>
+                  <div><strong>Modalidad:</strong> ${escapeHtml(deliveryLabel)}</div>
+                  <div style="grid-column:1 / -1;"><strong>Destino / Retiro:</strong> ${escapeHtml(shippingDest)}</div>
+                </div>
+              </div>
+
+              <div class="table-scroll">
+                <table class="wms-table">
+                  <thead>
+                    <tr>
+                      <th>SKU / Rack</th>
+                      <th>Producto</th>
+                      <th>Cant.</th>
+                      <th style="text-align:right;">Subtotal USD</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${orderItems
+                      .map(
+                        (item) => `
+                          <tr>
+                            <td>
+                              <div class="mono" style="font-weight:600;">${escapeHtml(item.sku)}</div>
+                              <div style="font-size:11.5px; color:var(--ink-muted);">${escapeHtml(item.ubicacion)}</div>
+                            </td>
+                            <td>${escapeHtml(item.nombre)}</td>
+                            <td class="mono">${item.qty}</td>
+                            <td class="mono" style="text-align:right;">${formatUSD(item.lineUSD)}</td>
+                          </tr>
+                        `
+                      )
+                      .join('')}
+                  </tbody>
+                </table>
+              </div>
+
+              <div style="display:flex; flex-direction:column; gap:6px; padding-top:4px;">
+                <div class="summary-row">
+                  <span>Subtotal</span>
+                  <span class="mono">${formatUSD(subtotalUSD)} &middot; ${formatVES(subtotalUSD)}</span>
+                </div>
+                <div class="summary-row">
+                  <span>IVA (16%)</span>
+                  <span class="mono">${formatUSD(ivaUSD)} &middot; ${formatVES(ivaUSD)}</span>
+                </div>
+                <div class="summary-row total">
+                  <span>Total USD</span>
+                  <span class="mono">${formatUSD(totalUSD)}</span>
+                </div>
+                <div class="summary-row total" style="border-top:0; padding-top:0; color:var(--accent);">
+                  <span>Total Bolívares (Tasa BCV ${formatNumberVE(state.bcvRate)})</span>
+                  <span class="mono">${formatVES(totalUSD)}</span>
+                </div>
+              </div>
+
+              <div style="display:flex; justify-content:flex-end; gap:10px;">
+                <button type="button" id="printReceiptBtn" class="btn-secondary">Imprimir comprobante</button>
+                <button type="button" class="btn-primary" data-close-modal="receiptModal">Listo</button>
+              </div>
+            </div>
+          `;
+
+          document.getElementById('printReceiptBtn').addEventListener('click', () => window.print());
+          openModal('receiptModal');
+          showToast(`Orden ${orderNumber} generada y descontada del inventario.`);
+        }
+
+        // Warehouse Panel (WMS)
+        function renderWarehousePanel() {
+          const totalUnits = state.inventory.reduce((acc, p) => acc + p.stockActual, 0);
+          const totalValUSD = state.inventory.reduce((acc, p) => acc + p.stockActual * p.precioUSD, 0);
+          const alertSkus = state.inventory.filter((p) => p.stockActual <= p.stockMinimo).length;
+          const outSkus = state.inventory.filter((p) => p.stockActual === 0).length;
+
+          document.getElementById('wmsKpiStrip').innerHTML = `
+            <div class="wms-kpi-card">
+              <div class="wms-kpi-label">Total Unidades en Almacén</div>
+              <div class="wms-kpi-value">${totalUnits} und.</div>
+              <div class="wms-kpi-sub">${state.inventory.length} SKUs registrados</div>
+            </div>
+            <div class="wms-kpi-card">
+              <div class="wms-kpi-label">Valorización de Inventario</div>
+              <div class="wms-kpi-value">${formatUSD(totalValUSD)}</div>
+              <div class="wms-kpi-sub">${formatVES(totalValUSD)}</div>
+            </div>
+            <div class="wms-kpi-card">
+              <div class="wms-kpi-label">Alertas de Reposición</div>
+              <div class="wms-kpi-value" style="color:${alertSkus > 0 ? 'var(--warn-text)' : 'var(--ok-text)'};">${alertSkus} SKUs</div>
+              <div class="wms-kpi-sub">${outSkus} agotados actualmente</div>
+            </div>
+            <div class="wms-kpi-card">
+              <div class="wms-kpi-label">Movimientos en Kardex</div>
+              <div class="wms-kpi-value">${state.kardex.length}</div>
+              <div class="wms-kpi-sub">Tasa BCV: Bs. ${formatNumberVE(state.bcvRate)}</div>
+            </div>
+          `;
+
+          const q = state.wmsSearch.trim().toLowerCase();
+          const rows = state.inventory.filter((p) => {
+            if (state.wmsCategory !== 'Todas' && p.categoria !== state.wmsCategory) return false;
+            if (state.wmsAlertOnly && p.stockActual > p.stockMinimo) return false;
+            if (q) {
+              const txt = `${p.sku} ${p.nombre} ${p.marca} ${p.ubicacionAlmacen}`.toLowerCase();
+              if (!txt.includes(q)) return false;
+            }
+            return true;
+          });
+
+          const tbody = document.getElementById('wmsTableBody');
+          if (rows.length === 0) {
+            tbody.innerHTML = `
+              <tr>
+                <td colspan="7" style="text-align:center; padding:28px; color:var(--ink-muted);">
+                  No hay artículos que coincidan con el filtro de almacén seleccionado.
+                </td>
+              </tr>
+            `;
+          } else {
+            tbody.innerHTML = rows
+              .map((p) => {
+                const st = getStockStatus(p);
+                return `
+                  <tr>
+                    <td class="mono" style="font-weight:600; white-space:nowrap;">${escapeHtml(p.sku)}</td>
+                    <td>
+                      <div style="display:flex; align-items:center; gap:10px;">
+                        <div class="wms-thumb">
+                          <img
+                            src="${escapeHtml(p.imagen)}"
+                            alt="${escapeHtml(p.nombre)}"
+                            referrerpolicy="no-referrer"
+                            onerror="window.handleImgError(this, ${p.id})"
+                          />
+                          <div class="photo-fallback-label">
+                            <span class="photo-fallback-sku">${escapeHtml(p.sku.slice(-3))}</span>
+                          </div>
+                        </div>
+                        <div>
+                          <div style="font-weight:600; color:var(--ink-primary);">${escapeHtml(p.nombre)}</div>
+                          <div style="font-size:12px; color:var(--ink-muted);">${escapeHtml(p.marca)} &middot; ${formatUSD(p.precioUSD)}</div>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="mono" style="font-size:12.5px; white-space:nowrap;">${escapeHtml(p.ubicacionAlmacen)}</td>
+                    <td class="mono" style="font-weight:700; font-size:14px;">${p.stockActual}</td>
+                    <td class="mono" style="color:var(--ink-muted);">${p.stockMinimo}</td>
+                    <td>
+                      <span class="card-stock-row ${st.cssClass}" style="margin:0; padding:0; white-space:nowrap;">
+                        ${st.icon}
+                        <span>${escapeHtml(st.label)}</span>
+                      </span>
+                    </td>
+                    <td>
+                      <div class="wms-adjust-group">
+                        <button type="button" class="btn-adj btn-adj-minus" data-wms-adj="${p.id}" data-delta="-1" ${p.stockActual <= 0 ? 'disabled' : ''}>-1</button>
+                        <button type="button" class="btn-adj btn-adj-plus" data-wms-adj="${p.id}" data-delta="5">+5</button>
+                        <button type="button" class="btn-adj" data-edit-photo="${p.id}" title="Editar URL de fotografía">Cambiar foto</button>
+                      </div>
+                    </td>
+                  </tr>
+                `;
+              })
+              .join('');
+          }
+
+          // Render Kardex
+          const kardexBody = document.getElementById('kardexTableBody');
+          kardexBody.innerHTML = state.kardex
+            .map(
+              (k) => `
+                <tr>
+                  <td class="mono" style="font-size:12px; white-space:nowrap;">${escapeHtml(k.hora)}</td>
+                  <td class="mono" style="font-weight:600; white-space:nowrap;">${escapeHtml(k.sku)}</td>
+                  <td>${escapeHtml(k.producto)}</td>
+                  <td>${escapeHtml(k.tipo)}</td>
+                  <td class="mono" style="font-weight:600; color:${String(k.cantidad).startsWith('-') ? 'var(--danger-text)' : 'var(--ok-text)'};">${escapeHtml(k.cantidad)}</td>
+                  <td class="mono">${escapeHtml(k.stockFinal)}</td>
+                </tr>
+              `
+            )
+            .join('');
+        }
+
+        function adjustInventory(productId, delta) {
+          const prod = state.inventory.find((p) => p.id === productId);
+          if (!prod) return;
+          const next = Math.max(0, prod.stockActual + delta);
+          const actualDelta = next - prod.stockActual;
+          if (actualDelta === 0) return;
+
+          prod.stockActual = next;
+          const tipo = actualDelta > 0 ? 'Reposición manual (+5)' : 'Ajuste manual (-1)';
+          pushKardex(prod.sku, prod.nombre, tipo, actualDelta, prod.stockActual);
+
+          saveInventory();
+          syncCartWithStock();
+          renderHeader();
+          renderCatalog();
+          renderCartDrawer();
+          renderWarehousePanel();
+          showToast(`${prod.sku}: stock actualizado a ${prod.stockActual} und.`);
+        }
+
+        function simulateWarehouseScenario() {
+          // Sets concrete SKUs into Disponible, Stock crítico and Agotado for instant demonstration
+          const updates = [
+            { sku: 'VE-COMP-001', target: 22, label: 'Disponible' },
+            { sku: 'VE-COMP-003', target: 2, label: 'Stock crítico' },
+            { sku: 'VE-PCNT-004', target: 0, label: 'Agotado' },
+            { sku: 'VE-HOGAR-001', target: 3, label: 'Stock crítico' },
+            { sku: 'VE-ENER-001', target: 0, label: 'Agotado' },
+            { sku: 'VE-ENER-003', target: 9, label: 'Disponible' }
+          ];
+
+          updates.forEach((u) => {
+            const prod = state.inventory.find((p) => p.sku === u.sku);
+            if (prod) {
+              const delta = u.target - prod.stockActual;
+              prod.stockActual = u.target;
+              pushKardex(
+                prod.sku,
+                prod.nombre,
+                `Escenario de prueba (${u.label})`,
+                delta,
+                prod.stockActual
+              );
+            }
+          });
+
+          saveInventory();
+          syncCartWithStock();
+          renderHeader();
+          renderCatalog();
+          renderCartDrawer();
+          renderWarehousePanel();
+          showToast('Escenario de prueba aplicado: revisa estados Disponible, Crítico y Agotado.');
+        }
+
+        function resetInventoryToDefault() {
+          state.inventory = structuredClone(INITIAL_CATALOG);
+          pushKardex('SISTEMA', 'Catálogo completo', 'Restauración de inventario base', '20 SKUs', '-');
+          saveInventory();
+          syncCartWithStock();
+          renderHeader();
+          renderCatalog();
+          renderCartDrawer();
+          renderWarehousePanel();
+          showToast('Inventario restaurado a los valores iniciales.');
+        }
+
+        // Modal / Drawer Controls
+        function openModal(id) {
+          document.getElementById(id).classList.add('open');
+        }
+
+        function closeModal(id) {
+          document.getElementById(id).classList.remove('open');
+        }
+
+        function openCartDrawer() {
+          renderCartDrawer();
+          document.getElementById('cartDrawer').classList.add('open');
+        }
+
+        function closeCartDrawer() {
+          document.getElementById('cartDrawer').classList.remove('open');
+        }
+
+        function openBcvModal() {
+          document.getElementById('bcvRateInput').value = state.bcvRate.toFixed(2);
+          openModal('bcvModal');
+        }
+
+        let editingPhotoProductId = null;
+
+        function updatePhotoPreview(url, sku, name) {
+          const img = document.getElementById('editPhotoPreviewImg');
+          const fb = document.getElementById('editPhotoPreviewFallback');
+          document.getElementById('editPhotoFallbackSku').textContent = sku;
+          document.getElementById('editPhotoFallbackName').textContent = name;
+
+          if (!url) {
+            img.style.display = 'none';
+            fb.classList.add('visible');
+            return;
+          }
+          fb.classList.remove('visible');
+          img.style.display = 'block';
+          img.onerror = function () {
+            img.style.display = 'none';
+            fb.classList.add('visible');
+          };
+          img.src = url;
+        }
+
+        function openEditPhotoModal(productId) {
+          const prod = state.inventory.find((p) => p.id === productId);
+          if (!prod) return;
+          editingPhotoProductId = productId;
+          document.getElementById('editPhotoSku').textContent = prod.sku;
+          document.getElementById('editPhotoName').textContent = prod.nombre;
+          document.getElementById('editPhotoPrimaryInput').value = prod.imagen || '';
+          document.getElementById('editPhotoAltInput').value = prod.imagenAlternativa || '';
+          updatePhotoPreview(prod.imagen, prod.sku, prod.nombre);
+          openModal('editPhotoModal');
+        }
+
+        function openWarehousePanel() {
+          renderWarehousePanel();
+          openModal('warehouseModal');
+        }
+
+        // Event Wiring
+        function bindEvents() {
+          // Search & Catalog filters
+          document.getElementById('searchInput').addEventListener('input', (e) => {
+            state.searchQuery = e.target.value;
+            renderCatalog();
+          });
+
+          document.getElementById('onlyAvailableCheckbox').addEventListener('change', (e) => {
+            state.onlyAvailable = e.target.checked;
+            renderCatalog();
+          });
+
+          document.getElementById('categoryTabs').addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-category]');
+            if (!btn) return;
+            state.activeCategory = btn.getAttribute('data-category');
+            renderCategories();
+            renderCatalog();
+          });
+
+          // Product Grid delegation
+          document.getElementById('productGrid').addEventListener('click', (e) => {
+            const detailBtn = e.target.closest('[data-quick-view]');
+            if (detailBtn) {
+              openQuickView(Number(detailBtn.getAttribute('data-quick-view')));
+              return;
+            }
+            const addBtn = e.target.closest('[data-add-cart]');
+            if (addBtn) {
+              addToCart(Number(addBtn.getAttribute('data-add-cart')), 1);
+            }
+          });
+
+          // Footer category shortcuts
+          document.querySelectorAll('[data-footer-cat]').forEach((link) => {
+            link.addEventListener('click', () => {
+              state.activeCategory = link.getAttribute('data-footer-cat');
+              renderCategories();
+              renderCatalog();
+            });
+          });
+
+          // BCV Rate Modal
+          document.getElementById('openBcvModalBtn').addEventListener('click', openBcvModal);
+          document.getElementById('footerBcvBtn').addEventListener('click', openBcvModal);
+
+          document.querySelectorAll('[data-preset-bcv]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              document.getElementById('bcvRateInput').value = btn.getAttribute('data-preset-bcv');
+            });
+          });
+
+          document.getElementById('bcvForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const val = parseFloat(document.getElementById('bcvRateInput').value);
+            if (isNaN(val) || val <= 0) return;
+            state.bcvRate = val;
+            saveBcvRate();
+            renderHeader();
+            renderCatalog();
+            renderCartDrawer();
+            renderWarehousePanel();
+            closeModal('bcvModal');
+            showToast(`Tasa BCV actualizada a Bs. ${formatNumberVE(val)}`);
+          });
+
+          // Cart Drawer
+          document.getElementById('openCartBtn').addEventListener('click', openCartDrawer);
+          document.getElementById('closeCartBtn').addEventListener('click', closeCartDrawer);
+          document.getElementById('cartDrawer').addEventListener('click', (e) => {
+            if (e.target.id === 'cartDrawer') closeCartDrawer();
+          });
+
+          document.getElementById('cartDrawerBody').addEventListener('click', (e) => {
+            const minus = e.target.closest('[data-cart-minus]');
+            if (minus) {
+              updateCartItemQty(Number(minus.getAttribute('data-cart-minus')), -1);
+              return;
+            }
+            const plus = e.target.closest('[data-cart-plus]');
+            if (plus) {
+              updateCartItemQty(Number(plus.getAttribute('data-cart-plus')), 1);
+              return;
+            }
+            const rem = e.target.closest('[data-remove-cart]');
+            if (rem) {
+              removeFromCart(Number(rem.getAttribute('data-remove-cart')));
+            }
+          });
+
+          // Warehouse Panel
+          document.getElementById('openWarehouseNavBtn').addEventListener('click', openWarehousePanel);
+          document.getElementById('heroWarehouseBtn').addEventListener('click', openWarehousePanel);
+          document.getElementById('footerWarehouseBtn').addEventListener('click', openWarehousePanel);
+
+          document.getElementById('wmsSearchInput').addEventListener('input', (e) => {
+            state.wmsSearch = e.target.value;
+            renderWarehousePanel();
+          });
+
+          document.getElementById('wmsCategoryFilter').addEventListener('change', (e) => {
+            state.wmsCategory = e.target.value;
+            renderWarehousePanel();
+          });
+
+          document.getElementById('wmsAlertOnlyCheckbox').addEventListener('change', (e) => {
+            state.wmsAlertOnly = e.target.checked;
+            renderWarehousePanel();
+          });
+
+          document.getElementById('wmsTableBody').addEventListener('click', (e) => {
+            const photoBtn = e.target.closest('[data-edit-photo]');
+            if (photoBtn) {
+              openEditPhotoModal(Number(photoBtn.getAttribute('data-edit-photo')));
+              return;
+            }
+            const btn = e.target.closest('[data-wms-adj]');
+            if (!btn) return;
+            const id = Number(btn.getAttribute('data-wms-adj'));
+            const delta = Number(btn.getAttribute('data-delta'));
+            adjustInventory(id, delta);
+          });
+
+          document.getElementById('editPhotoPrimaryInput').addEventListener('input', (e) => {
+            const prod = state.inventory.find((p) => p.id === editingPhotoProductId);
+            if (!prod) return;
+            updatePhotoPreview(e.target.value.trim(), prod.sku, prod.nombre);
+          });
+
+          document.getElementById('restoreOriginalPhotoBtn').addEventListener('click', () => {
+            const base = INITIAL_CATALOG.find((p) => p.id === editingPhotoProductId);
+            if (!base) return;
+            document.getElementById('editPhotoPrimaryInput').value = base.imagen;
+            document.getElementById('editPhotoAltInput').value = base.imagenAlternativa;
+            updatePhotoPreview(base.imagen, base.sku, base.nombre);
+          });
+
+          document.getElementById('editPhotoForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const prod = state.inventory.find((p) => p.id === editingPhotoProductId);
+            if (!prod) return;
+            const newUrl = document.getElementById('editPhotoPrimaryInput').value.trim();
+            const newAlt = document.getElementById('editPhotoAltInput').value.trim();
+            if (!newUrl) return;
+
+            prod.imagen = newUrl;
+            prod.imagenAlternativa = newAlt || prod.imagenAlternativa;
+            pushKardex(prod.sku, prod.nombre, 'Actualización de fotografía', 'URL', prod.stockActual);
+            saveInventory();
+            renderCatalog();
+            renderCartDrawer();
+            renderWarehousePanel();
+            closeModal('editPhotoModal');
+            showToast(`Fotografía actualizada para ${prod.sku}`);
+          });
+
+          document.getElementById('simulateScenarioBtn').addEventListener('click', simulateWarehouseScenario);
+          document.getElementById('resetInventoryBtn').addEventListener('click', resetInventoryToDefault);
+          document.getElementById('clearKardexBtn').addEventListener('click', () => {
+            state.kardex = [];
+            pushKardex('SISTEMA', 'Bitácora reiniciada', 'Limpieza de Kardex', '0', '-');
+            renderWarehousePanel();
+            showToast('Bitácora de Kardex reiniciada.');
+          });
+
+          // Close modals on button click, backdrop click, or Escape
+          document.addEventListener('click', (e) => {
+            const closeBtn = e.target.closest('[data-close-modal]');
+            if (closeBtn) {
+              closeModal(closeBtn.getAttribute('data-close-modal'));
+              return;
+            }
+            if (e.target.classList.contains('backdrop')) {
+              e.target.classList.remove('open');
+            }
+          });
+
+          document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+              document.querySelectorAll('.backdrop.open').forEach((m) => m.classList.remove('open'));
+              closeCartDrawer();
+            }
+          });
+        }
+
+        // Init
+        loadState();
+        renderHeader();
+        renderCategories();
+        renderCatalog();
+        bindEvents();
+      })();
+    </script>
+  </body>
+</html>
